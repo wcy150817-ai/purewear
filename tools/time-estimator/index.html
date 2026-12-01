@@ -538,6 +538,13 @@ html, body {
 
                 <div class="omni-group-title">1. Facility &amp; Production Rate</div>
 
+                <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;" class="no-print">
+                    <button type="button" class="omni-action-btn" style="padding:4px 8px; font-size:11px;" onclick="applyBuildingPreset(10000,'3200',8,'1.0')">10k Office</button>
+                    <button type="button" class="omni-action-btn" style="padding:4px 8px; font-size:11px;" onclick="applyBuildingPreset(5000,'1500',10,'1.35')">5k Medical</button>
+                    <button type="button" class="omni-action-btn" style="padding:4px 8px; font-size:11px;" onclick="applyBuildingPreset(25000,'3500',24,'1.0')">25k School</button>
+                    <button type="button" class="omni-action-btn" style="padding:4px 8px; font-size:11px;" onclick="applyBuildingPreset(2500,'300',6,'1.25')">2.5k Deep Home</button>
+                </div>
+
                 <div class="omni-row">
                     <div class="omni-label">
                         <span>Cleanable floor area</span>
@@ -689,9 +696,10 @@ html, body {
 
                 <div class="omni-group-title" style="margin-top:12px;">3. Quick Actions</div>
                 <div class="omni-footer-actions">
-                    <button class="omni-action-btn omni-print-btn" onclick="window.print()">🖨️ Print Work Order</button>
-                    <button type="button" class="omni-action-btn" onclick="resetDefaults()">↺ Reset</button>
+                    <button type="button" class="omni-action-btn omni-print-btn" onclick="window.print()">🖨️ Print Work Order</button>
+                    <button type="button" class="omni-action-btn" onclick="exportWalkthroughCSV()">📊 Walkthrough CSV</button>
                     <button type="button" class="omni-action-btn" onclick="copyTimeEstimate()">📋 Copy</button>
+                    <button type="button" class="omni-action-btn" onclick="resetDefaults()">↺ Reset</button>
                 </div>
 
             </div>
@@ -770,6 +778,42 @@ html, body {
             document.getElementById('soloTime').textContent = formatHoursMinutes(totalManHours * 60);
             document.getElementById('twoProTime').textContent = formatHoursMinutes((totalManHours / 2) * 60);
             document.getElementById('threeProTime').textContent = formatHoursMinutes((totalManHours / 3) * 60);
+        }
+
+        function applyBuildingPreset(sqft, rateVal, fixtures, appaVal) {
+            document.getElementById('areaUnit').value = 'sqft';
+            currentUnit = 'sqft';
+            document.getElementById('areaInput').value = sqft;
+            document.getElementById('facilitySelect').value = rateVal;
+            document.getElementById('fixturesInput').value = fixtures;
+            document.getElementById('appaSelect').value = appaVal;
+            calculateTime();
+            showToast('Preset loaded: ' + sqft.toLocaleString() + ' sq ft.');
+        }
+
+        function exportWalkthroughCSV() {
+            var facSel = document.getElementById('facilitySelect');
+            var facName = facSel.options[facSel.selectedIndex].text;
+            var rows = [
+                ['Field', 'Value'],
+                ['Cleanable Area', document.getElementById('areaInput').value + ' ' + currentUnit],
+                ['Facility Category', facName],
+                ['Restroom Fixtures', document.getElementById('fixturesInput').value],
+                ['Cleaning Units (1K sq ft)', document.getElementById('cuDisplay').textContent],
+                ['Total Billable Labor (man-hours)', document.getElementById('manHoursDisplay').value],
+                ['Required Crew for Window', document.getElementById('reqCrewDisplay').value],
+                ['On-Site Clock Duration', document.getElementById('durationDisplay').value],
+                ['Blended Production Rate', document.getElementById('effRateDisplay').textContent]
+            ];
+            var csv = rows.map(function(r) { return r.map(function(c) { return '"' + String(c).replace(/"/g, '""') + '"'; }).join(','); }).join('\n');
+            var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = 'purewear_walkthrough_workloading_' + new Date().toISOString().split('T')[0] + '.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Walkthrough workloading CSV downloaded!');
         }
 
         function resetDefaults() {
