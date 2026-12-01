@@ -109,6 +109,27 @@
   .omni-calculator-widget { box-shadow: none !important; border: 1px solid #ddd !important; }
   body { background: #fff !important; }
 }
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+.omni-layout-grid, .omni-article, .omni-calculator-aside, .omni-calculator-widget, .omni-math-block, .omni-case-study, .omni-row, .omni-input-group, select.omni-select {
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.omni-table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+.omni-math-equation {
+  overflow-x: auto;
+  max-width: 100%;
+  word-break: break-word;
+}
 </style>
 </head>
 <body>
@@ -458,6 +479,10 @@
                     </div>
                 </div>
 
+                <div id="safetyVerdictBanner" style="margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: #FEF2F2; border: 1px solid #FECACA; font-size: 12.5px; line-height: 1.5; color: #7F1D1D;">
+                    <strong>Live Assessment:</strong> ☠️ DEADLY: CHLORINE GAS — Chlorine Gas (Cl₂). Coughing, burning eyes, lung edema.
+                </div>
+
                 <!-- 紧急求助电话直接展示 -->
                 <div style="margin-top: 14px; padding: 12px; background: #FEF2F2; border: 1px solid #FECACA; border-radius: var(--radius-sm); font-size: 12px;">
                     <div style="display: flex; justify-content: space-between; align-items: center;">
@@ -619,12 +644,19 @@
             const c1 = document.getElementById('chem1').value;
             const c2 = document.getElementById('chem2').value;
 
+            const banner = document.getElementById('safetyVerdictBanner');
             if (c1 === c2) {
                 document.getElementById('verdictStatus').value = '✅ IDENTICAL CHEMICAL';
                 document.getElementById('verdictStatus').style.color = '#10B981';
                 document.getElementById('verdictStatus').parentElement.style.background = '#ECFDF5';
                 document.getElementById('reactionByproducts').value = 'No chemical reaction occurs';
                 document.getElementById('symptomsText').value = 'Safe to combine identical products';
+                if (banner) {
+                    banner.style.background = '#ECFDF5';
+                    banner.style.borderColor = '#A7F3D0';
+                    banner.style.color = '#065F46';
+                    banner.innerHTML = '<strong>Live Assessment:</strong> ✅ IDENTICAL CHEMICAL — No chemical reaction occurs. Safe to combine identical products.';
+                }
                 return;
             }
 
@@ -639,12 +671,24 @@
                 document.getElementById('verdictStatus').parentElement.style.background = match.bg;
                 document.getElementById('reactionByproducts').value = match.byproduct;
                 document.getElementById('symptomsText').value = match.symptoms;
+                if (banner) {
+                    banner.style.background = match.bg;
+                    banner.style.borderColor = match.color;
+                    banner.style.color = '#1F2937';
+                    banner.innerHTML = '<strong>Live Assessment:</strong> ' + match.status + ' — ' + match.byproduct + '. ' + match.symptoms + '.';
+                }
             } else {
                 document.getElementById('verdictStatus').value = '✅ NO LETHAL REACTION DETECTED';
                 document.getElementById('verdictStatus').style.color = '#10B981';
                 document.getElementById('verdictStatus').parentElement.style.background = '#ECFDF5';
                 document.getElementById('reactionByproducts').value = 'No dangerous volatile gases identified';
                 document.getElementById('symptomsText').value = 'Standard custodial ventilation recommended';
+                if (banner) {
+                    banner.style.background = '#ECFDF5';
+                    banner.style.borderColor = '#A7F3D0';
+                    banner.style.color = '#065F46';
+                    banner.innerHTML = '<strong>Live Assessment:</strong> ✅ NO LETHAL REACTION DETECTED — No dangerous volatile gases identified. Standard custodial ventilation recommended.';
+                }
             }
         }
 
