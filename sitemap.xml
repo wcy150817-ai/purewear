@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/expense-tracker/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/mixing-guide/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -207,6 +207,12 @@
   <url>
     <loc>https://tool.purewearspace.com/tools/everyday-stain-cleaning-cheat-sheet/</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>

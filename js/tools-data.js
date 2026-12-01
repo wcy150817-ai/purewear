@@ -113,12 +113,12 @@ const TOOLS_DATA = [
     },
     {
         id: 'mixing-guide',
-        title: 'Chemical Mixing & Ratio Guide',
+        title: 'Cleaning Chemical Mixing Guide & Dilution Chart (1:10–1:256)',
         icon: '🧴',
-        desc: 'Ready-to-use chemical mixing reference chart with standard dilution ratios for 15+ cleaning chemicals.',
+        desc: 'Convert 1:10, 1:32, 1:64, 1:128, 1:200, and 1:256 ratios into exact fl oz and mL for 32 oz spray bottles, 1-gal jugs, and 5-gal buckets with printable OSHA secondary labels.',
         category: 'safety',
         tag: 'Safety',
-        featured: false,
+        featured: true,
         url: '/tools/mixing-guide/'
     },
     {
@@ -163,12 +163,12 @@ const TOOLS_DATA = [
     },
     {
         id: 'expense-tracker',
-        title: 'Income & Expense Ledger',
+        title: 'Cleaning Profit Tracking & Schedule C Expense Ledger',
         icon: '📊',
-        desc: 'Track recurring commercial client revenue, fuel costs, and supply overhead with net margin reports.',
+        desc: 'Free no-login cleaning company profit tracking and IRS Schedule C bookkeeping ledger with live P&L ratios and 1-click CSV/Excel export.',
         category: 'pricing',
         tag: 'Finance',
-        featured: false,
+        featured: true,
         url: '/tools/expense-tracker/'
     },
     {
@@ -320,6 +320,16 @@ const TOOLS_DATA = [
         tag: 'Home Guide',
         featured: true,
         url: '/tools/everyday-stain-cleaning-cheat-sheet/'
+    },
+    {
+        id: 'dry-cleaner-valuation-calculator',
+        title: 'Dry Cleaner Valuation Calculator (2026): SDE Multiples & Add-Backs',
+        icon: '🏢',
+        desc: 'Value a dry cleaning plant or drop store using 2026 SDE multiples (1.4x–3.5x), revenue cross-checks, equipment/perc environmental compliance, lease strength, and SBA 7(a) DSCR checks.',
+        category: 'pricing',
+        tag: 'New',
+        featured: true,
+        url: '/tools/dry-cleaner-valuation-calculator/'
     }
 ];
 

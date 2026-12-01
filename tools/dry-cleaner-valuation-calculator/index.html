@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Dry Cleaner Valuation Calculator (2026): SDE Multiples, Revenue Multiple &amp; Add-Backs | PureWear Space</title>
+    <meta name="description" content="Calculate how much a dry cleaning business is worth using 2026 SDE multiples (1.4x–3.5x), annual revenue multiples (0.5x–0.8x), equipment age, lease term, and Phase I/II environmental compliance adjusters. Free, no-login calculator with CSV export.">
+    <link rel="canonical" href="https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Dry Cleaner Valuation Calculator (2026): SDE Multiples &amp; Add-Backs">
+    <meta property="og:description" content="Free no-login dry cleaning business valuation calculator using SDE multiples, revenue multiples, lease strength, solvent compliance, and route-revenue adjusters.">
+    <meta property="og:url" content="https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/">
+    <meta property="og:type" content="article">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Dry Cleaner Valuation Calculator (2026): SDE Multiples, Revenue Multiple & Add-Backs",
+      "description": "How to value a dry cleaning business using Seller's Discretionary Earnings (SDE), revenue multiples, SBA 7(a) lending rules, equipment replacement reserves, lease term strength, and Phase I/II perchloroethylene environmental due diligence.",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {
+        "@type": "Organization",
+        "name": "PureWear Financial & Operations Desk",
+        "url": "https://tool.purewearspace.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PureWear Space",
+        "url": "https://tool.purewearspace.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Dry Cleaner Valuation Calculator (SDE & Revenue Multiple)",
+      "url": "https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free interactive valuation calculator for dry cleaning plants and drop stores. Computes Seller's Discretionary Earnings (SDE), adjusted market multiples, implied revenue multiple, and downloadable CSV valuation summary."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What multiple do dry cleaners sell for in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Based on published Main Street business brokerage benchmarks (BizBuySell and IBBA quarterly data), small single-store dry cleaners with SDE under $100,000 typically trade around 1.4x to 1.8x SDE, typical owner-operated plants trade between 1.9x and 2.5x SDE, and well-optimized multi-store or route-heavy operations with clean environmental history can reach 2.5x to 3.5x SDE (or 3.5x to 4.5x EBITDA when management-run)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you calculate SDE for a dry cleaning business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seller's Discretionary Earnings (SDE) equals pre-tax net profit plus one full-time working owner's salary and payroll taxes, interest expense, depreciation and amortization, documented one-time non-recurring repairs (such as an emergency boiler replacement), and verifiable personal expenses run through the business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the revenue multiple for a dry cleaner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dry cleaners often sell in a broad range of 0.5x to 0.8x annual gross revenue, though revenue multiples are only a cross-check. Two shops with $400,000 in annual sales can differ dramatically in price depending on rent ratio, utility costs, machine age, and net SDE margin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does perchloroethylene (perc) environmental compliance affect dry cleaner value?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Historical perchloroethylene (perc) solvent use triggers strict SBA 7(a) environmental due diligence (ASTM Phase I and frequently Phase II soil and vapor testing). Unresolved contamination or older non-closed-loop equipment can reduce a buyer's multiple by 0.3x to 0.7x or render the shop ineligible for SBA bank financing altogether."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a dry cleaning drop store valued differently from a full on-site plant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Drop stores avoid heavy boiler, press, and solvent capital expenditures and carry lower environmental risk, which can attract more buyers, but they pay wholesale processing fees (often 35% to 50% of retail ticket) that compress gross margin. Full plants retain higher per-garment margins and can serve wholesale drop-store accounts, provided equipment and environmental compliance are clean."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+        html, body {
+            overflow-x: hidden !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box !important;
+        }
+        .omni-layout-grid, .omni-article {
+            width: 100% !important;
+            max-width: 100% !important;
+            min-width: 0 !important;
+            overflow-x: hidden !important;
+        }
+        .val-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 12px;
+            margin: 18px 0 24px;
+        }
+        .val-kpi-card {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 14px 16px;
+        }
+        .val-kpi-card.primary {
+            background: #eff6ff;
+            border-color: #93c5fd;
+        }
+        .val-kpi-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #475569;
+            margin-bottom: 4px;
+        }
+        .val-kpi-value {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #0f172a;
+            font-variant-numeric: tabular-nums;
+        }
+        .val-kpi-card.primary .val-kpi-value {
+            color: #1d4ed8;
+        }
+        .val-kpi-sub {
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 4px;
+        }
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 20px 0;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            background: #fff;
+        }
+        .bench-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 580px;
+            font-size: 0.9rem;
+        }
+        .bench-table th {
+            background: #1e3a8a;
+            color: #ffffff;
+            text-align: left;
+            padding: 10px 14px;
+            font-weight: 600;
+        }
+        .bench-table td {
+            padding: 10px 14px;
+            border-top: 1px solid #e5e7eb;
+            color: #1f2937;
+            vertical-align: top;
+        }
+        .bench-table tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        .cta-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+            border: 1px solid #bfdbfe;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 24px 0;
+        }
+        .cta-btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }
+        .cta-btn {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13.5px;
+            text-decoration: none !important;
+            color: #ffffff !important;
+        }
+        .risk-pill-good {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+        .risk-pill-warn {
+            display: inline-block;
+            background: #fef9c3;
+            color: #854d0e;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+        .risk-pill-bad {
+            display: inline-block;
+            background: #fee2e2;
+            color: #991b1b;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+        @media print {
+            .navbar, .footer, .omni-toc-bar, .omni-breadcrumb, .omni-feedback-box, .top-notice-bar, .no-print {
+                display: none !important;
+            }
+            .omni-layout-grid {
+                display: block !important;
+                max-width: 100% !important;
+                padding: 0 !important;
+            }
+            .omni-calculator-sticky {
+                position: static !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-notice-bar">
+        <span>👕 Commercial Garment Care &amp; Cleaning Workwear:</span>
+        <a href="https://purewearspace.com" target="_blank" rel="noopener">Explore PureWear Official Store &rarr;</a>
+    </div>
+
+    <nav class="navbar">
+        <a href="../../index.html" class="brand">Pure<span>Wear</span> <span style="font-weight: 400; color: var(--text-muted); font-size: 14px; margin-left: 2px;">Calculators</span></a>
+        <div class="nav-menu">
+            <a href="../../index.html" class="nav-link">Home</a>
+            <a href="../index.html" class="nav-link active">All Calculators</a>
+            <a href="../../resources.html" class="nav-link">Resources</a>
+            <a href="https://purewearspace.com" target="_blank" rel="noopener" class="nav-shop-btn">🛍️ Shop Workwear</a>
+        </div>
+    </nav>
+
+    <div class="omni-layout-grid">
+
+        <article class="omni-article">
+            <nav class="omni-breadcrumb">
+                <a href="../../index.html">Home</a>
+                <span class="sep">/</span>
+                <a href="../index.html">All Calculators</a>
+                <span class="sep">/</span>
+                <span>Dry Cleaner Valuation Calculator</span>
+            </nav>
+
+            <h1>Dry Cleaner Valuation Calculator (2026): SDE Multiples, Revenue Multiple &amp; Add-Backs</h1>
+
+            <div class="omni-author-bar">
+                <span class="author-badge">Main Street M&amp;A Benchmarks</span>
+                <span>By PureWear Financial &amp; Operations Desk</span>
+                <span class="sep">•</span>
+                <span class="live-indicator"><span class="live-dot"></span>Updated December 2026</span>
+            </div>
+
+            <div style="background:#eff6ff; border-left:4px solid #2563eb; padding:14px 16px; border-radius:6px; margin-bottom:20px; font-size:14.5px; line-height:1.6;">
+                <strong>Direct Answer (2026 Market Range):</strong> Independent owner-operated dry cleaners typically sell for <strong>1.9x to 2.5x Seller's Discretionary Earnings (SDE)</strong>, or roughly <strong>0.50x to 0.80x annual gross revenue</strong>. Smaller single-location shops under $100,000 SDE often trade at <strong>1.4x–1.8x SDE</strong>, while modern multi-store or delivery-route plants with clean environmental records and long-term leases can reach <strong>2.5x–3.5x SDE</strong>. Use the live calculator on the right (no login or email required) to compute your exact SDE add-backs, risk-adjusted multiple, and downloadable CSV valuation worksheet.
+            </div>
+
+            <nav class="omni-toc-bar">
+                <a href="#live-breakdown" class="omni-toc-pill">Live Valuation Readout</a>
+                <a href="#sde-multiples" class="omni-toc-pill">2026 Multiples Table</a>
+                <a href="#sde-formula" class="omni-toc-pill">SDE Add-Back Formula</a>
+                <a href="#value-drivers" class="omni-toc-pill">4 Value Adjusters</a>
+                <a href="#plant-vs-drop" class="omni-toc-pill">Plant vs. Drop Store</a>
+                <a href="#sba-financing" class="omni-toc-pill">SBA 7(a) &amp; Deal Structure</a>
+                <a href="#faq" class="omni-toc-pill">FAQ</a>
+            </nav>
+
+            <section id="live-breakdown">
+                <h2>Live Dry Cleaning Business Valuation Readout</h2>
+                <p>
+                    Every adjustment you make in the calculator panel updates the valuation dashboard below in real time. Unlike broker lead-capture widgets that hide your range behind a phone call, this model shows the transparent math connecting your <strong>normalized SDE</strong>, <strong>multiple adjustments</strong>, and <strong>implied revenue multiple cross-check</strong>.
+                </p>
+
+                <div class="val-summary-grid" id="valSummaryBox">
+                    <div class="val-kpi-card primary">
+                        <div class="val-kpi-label">Estimated Fair Market Value</div>
+                        <div class="val-kpi-value" id="midValCard">$318,000</div>
+                        <div class="val-kpi-sub" id="rangeValCard">Range: $278,000 – $358,000</div>
+                    </div>
+                    <div class="val-kpi-card">
+                        <div class="val-kpi-label">Normalized Annual SDE</div>
+                        <div class="val-kpi-value" id="sdeValCard">$148,000</div>
+                        <div class="val-kpi-sub" id="sdeMarginCard">SDE Margin: 32.9% of revenue</div>
+                    </div>
+                    <div class="val-kpi-card">
+                        <div class="val-kpi-label">Risk-Adjusted SDE Multiple</div>
+                        <div class="val-kpi-value" id="multValCard">2.15x</div>
+                        <div class="val-kpi-sub" id="multNoteCard">Base 2.20x &minus; 0.05x net adjusters</div>
+                    </div>
+                    <div class="val-kpi-card">
+                        <div class="val-kpi-label">Revenue Multiple Cross-Check</div>
+                        <div class="val-kpi-value" id="revMultCard">0.71x</div>
+                        <div class="val-kpi-sub" id="sbaCheckCard">SBA 7(a) DSCR: 2.41x (Bankable)</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sde-multiples">
+                <h2>2026 Dry Cleaner SDE &amp; Revenue Valuation Multiples</h2>
+                <p>
+                    Main Street dry cleaners are asset-heavy local service businesses. According to aggregated small-business transaction data published by BizBuySell Insight Reports and International Business Brokers Association (IBBA) Market Pulse surveys, earnings-based multiples (SDE for owner-operated shops and EBITDA for manager-run multi-site groups) dictate actual closing prices far more reliably than top-line sales alone.
+                </p>
+                <div class="table-wrap">
+                    <table class="bench-table">
+                        <thead>
+                            <tr>
+                                <th>Business Tier</th>
+                                <th>Annual SDE / EBITDA</th>
+                                <th>Typical Earnings Multiple</th>
+                                <th>Revenue Cross-Check</th>
+                                <th>Buyer Profile</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Small Owner-Operated Shop</strong></td>
+                                <td>Under $100,000 SDE</td>
+                                <td><strong>1.4x – 1.8x SDE</strong></td>
+                                <td>0.40x – 0.55x</td>
+                                <td>Individual buyer replacing a job; often requires seller financing</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Typical Independent Plant</strong></td>
+                                <td>$100,000 – $250,000 SDE</td>
+                                <td><strong>1.9x – 2.5x SDE</strong></td>
+                                <td>0.55x – 0.75x</td>
+                                <td>Experienced operator or SBA 7(a) buyer with 10%–15% down</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Optimized / Route-Driven Plant</strong></td>
+                                <td>$250,000 – $500,000 SDE</td>
+                                <td><strong>2.5x – 3.5x SDE</strong></td>
+                                <td>0.70x – 0.90x</td>
+                                <td>Multi-unit operator, regional consolidator, or search-fund buyer</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Multi-Store Hub &amp; Spoke Group</strong></td>
+                                <td>$500,000+ EBITDA</td>
+                                <td><strong>3.5x – 4.5x+ EBITDA</strong></td>
+                                <td>0.80x – 1.10x</td>
+                                <td>Private equity roll-up or strategic regional chain (full management layer)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Before running a valuation, make sure your underlying monthly books cleanly separate garment processing supplies, utilities, rent, and payroll. You can organize your annual P&amp;L lines first in our <a href="../expense-tracker/">Cleaning Business Profit &amp; Expense Ledger</a> or audit your labor ratio in our <a href="../profit-margin-calculator/">Cleaning Business Payroll % &amp; Profit Margin Calculator</a>.
+                </p>
+            </section>
+
+            <section id="sde-formula">
+                <h2>How to Calculate Seller's Discretionary Earnings (SDE) Properly</h2>
+                <p>
+                    Buyers and SBA lenders do not pay multiples on tax-return bottom lines without normalizing them, nor do they accept undocumented "cash sales." Every dollar added back to pre-tax net profit must appear on the business tax return (Schedule C, Form 1120-S, or Form 1065) or bank statements.
+                </p>
+
+                <div class="omni-math-block">
+                    <div class="omni-math-header">
+                        <span>📐 STANDARD DRY CLEANER SDE &amp; VALUATION EQUATIONS</span>
+                    </div>
+                    <div class="omni-math-equation" style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; line-height: 1.8;">
+                        <strong>SDE</strong> = Pre-Tax Net Profit + Owner Compensation + Interest + Depreciation/Amortization + Documented Add-Backs<br>
+                        <strong>Adjusted Multiple</strong> = Base Tier Multiple + Equipment/Solvent Adj. + Lease Adj. + Route/Commercial Adj.<br>
+                        <strong>Enterprise Value</strong> = SDE &times; Adjusted Multiple &nbsp;(+ Fair Market Value of Salable Inventory if excluded)
+                    </div>
+                    <div style="font-size: 12.5px; color: #664D1B; line-height: 1.6; margin-top: 8px;">
+                        <strong>Important Accounting Rule:</strong> Only <em>one</em> full-time working owner's salary can be added back into SDE. If a spouse or second partner works 35 hours per week at the counter without taking a W-2 paycheck, a buyer must deduct a market replacement wage (typically $35,000–$50,000/yr) from SDE before applying the multiple.
+                    </div>
+                </div>
+
+                <h3>What Counts as a Legitimate Add-Back vs. What Buyers Reject</h3>
+                <ul>
+                    <li><strong>Accepted Add-Backs:</strong> One working owner's W-2 wages and employer payroll taxes; depreciation on dry cleaning machines, boilers, and presses (Section 179 write-offs); interest on equipment loans that will be paid off at closing; verifiable personal auto leases, cell phones, or family health insurance paid by the corporation; documented one-time repairs (for example, a $14,000 boiler retubing or roof leak fix).</li>
+                    <li><strong>Rejected Add-Backs:</strong> Unreported cash register tickets (SBA underwriters strictly underwrite to filed IRS tax transcripts); ongoing routine maintenance (steamer hoses, press pads, perc/hydrocarbon filters); unpaid family labor; or deferred capital repairs on end-of-life machinery.</li>
+                </ul>
+            </section>
+
+            <section id="value-drivers">
+                <h2>4 Operational Adjusters That Move Your Multiple Up or Down</h2>
+                <p>
+                    Two dry cleaners can both earn $150,000 in annual SDE and sell $120,000 apart. In real dry-cleaning transactions, four concrete risk factors expand or compress your final multiple:
+                </p>
+
+                <div class="table-wrap">
+                    <table class="bench-table">
+                        <thead>
+                            <tr>
+                                <th>Value Driver</th>
+                                <th>Premium Profile (+Multiple)</th>
+                                <th>Discount Profile (&minus;Multiple)</th>
+                                <th>Typical Multiple Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1. Solvent &amp; Environmental Status</strong></td>
+                                <td><span class="risk-pill-good">Clean</span> Hydrocarbon, GreenEarth (silicone), or wet-cleaning system; clean Phase I ESA</td>
+                                <td><span class="risk-pill-bad">High Risk</span> Legacy perchloroethylene (perc) plant without Phase II clearance</td>
+                                <td><strong>&minus;0.50x to +0.20x</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>2. Equipment Age &amp; Condition</strong></td>
+                                <td><span class="risk-pill-good">Modern</span> Machines under 7 years old, maintained boiler &amp; tensioning presses</td>
+                                <td><span class="risk-pill-bad">Deferred CapEx</span> 15+ year old machines requiring $60k–$120k replacement</td>
+                                <td><strong>&minus;0.40x to +0.25x</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>3. Lease Term &amp; Rent Ratio</strong></td>
+                                <td><span class="risk-pill-good">Transferable</span> 7–10+ years remaining (with options) &amp; rent under 10% of revenue</td>
+                                <td><span class="risk-pill-warn">Short / Expensive</span> Under 3 years left, month-to-month, or rent above 15% of sales</td>
+                                <td><strong>&minus;0.45x to +0.20x</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>4. Delivery Routes &amp; B2B Accounts</strong></td>
+                                <td><span class="risk-pill-good">Recurring</span> 25%+ revenue from residential pickup routes, hotels, or uniform contracts</td>
+                                <td><span class="risk-pill-warn">Walk-In Only</span> 100% retail counter traffic vulnerable to work-from-home shifts</td>
+                                <td><strong>&minus;0.10x to +0.35x</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="plant-vs-drop">
+                <h2>Full On-Site Plant vs. Dry Cleaning Drop Store Valuation</h2>
+                <p>
+                    Choosing or valuing a dry cleaner requires separating <strong>full production plants</strong> (on-site cleaning machine, boiler, spotting board, and presses) from <strong>drop-off agencies (drop stores)</strong> that outsource cleaning to a wholesale plant:
+                </p>
+                <ul>
+                    <li><strong>Full Production Plant:</strong> Higher gross margins (typically 75%–82% before direct labor and utilities) and full control over garment turnaround speed and quality. Plants can also add high-margin wholesale drop accounts. However, buyers carefully inspect boiler certificates, EPA/state air permits, and machine replacement costs, because a single new 40–60 lb hydrocarbon dry cleaning machine can cost $45,000–$85,000 installed.</li>
+                    <li><strong>Drop Store (Non-Plant):</strong> Minimal equipment replacement risk and virtually zero soil-contamination exposure, making lease assignment and SBA approval significantly smoother. The tradeoff is wholesale processing cost—typically 35% to 50% of retail ticket—which compresses operating leverage and makes lease cost and neighborhood foot traffic paramount.</li>
+                    <li><strong>Hub-and-Spoke Plant + Drop Stores:</strong> Combining one central processing plant with 2 to 4 satellite drop stores and recurring van delivery routes produces the highest multiples in the industry (2.5x–3.5x+ SDE) because fixed boiler and presser labor spreads across multiple revenue streams.</li>
+                </ul>
+            </section>
+
+            <section id="sba-financing">
+                <h2>SBA 7(a) Financing Reality Check &amp; Deal Structure</h2>
+                <p>
+                    Most dry cleaning acquisitions above $150,000 rely on <strong>SBA 7(a) acquisition loans</strong> (typically 10% buyer equity injection, 10-year amortization, variable rate tied to Prime + spread). Even if a seller demands 3.0x SDE, a bank will reject the deal unless the business clears two strict underwriting tests:
+                </p>
+                <ol>
+                    <li><strong>Debt Service Coverage Ratio (DSCR &ge; 1.25x):</strong> After paying a market replacement wage for the buyer (living expenses / owner draw), the remaining free cash flow must cover annual principal and interest payments by at least 1.25x (many conservative lenders require 1.35x–1.50x). Our calculator computes an indicative SBA 7(a) 10-year DSCR automatically so you can test whether your asking price is bankable.</li>
+                    <li><strong>Environmental Due Diligence (SBA SOP 50 10):</strong> Because dry cleaners are classified as NAICS 812320 (environmentally sensitive industry), SBA lenders automatically require a Phase I Environmental Site Assessment (ESA) for any property where dry cleaning solvents are or were used—and almost always escalate to a Phase II subsurface soil/vapor test if perchloroethylene (perc) was ever present on-site.</li>
+                    <li><strong>Asset Sale vs. Stock Sale:</strong> Over 90% of small dry cleaner sales are structured as <strong>asset purchases</strong> (equipment, customer list, phone number, POS data, lease assignment, non-compete agreement) so the buyer does not inherit historical tax, wage, or prior environmental liabilities.</li>
+                </ol>
+
+                <div class="cta-card no-print">
+                    <div style="font-size:15px; font-weight:800; color:#0f172a;">Prepare Clean Books &amp; Recurring Revenue Before You Value or Sell</div>
+                    <p style="font-size:13.5px; color:#334155; margin:8px 0 0;">
+                        Clean W-2 payroll records, documented recurring routes, and verified supply cost ratios directly raise your SBA bankability and final exit multiple. Explore vetted tools used by cleaning and garment-care operators:
+                    </p>
+                    <div class="cta-btn-row">
+                        <a href="https://bbux.me/o9xAj2b5" target="_blank" rel="sponsored noopener" class="cta-btn" style="background:#ea580c; color:#ffffff !important;">Automate Recurring Routes &amp; Invoicing with Housecall Pro &rarr;</a>
+                        <a href="https://bbux.me/EarLmEW7" target="_blank" rel="sponsored noopener" class="cta-btn" style="background:#1e3a8a; color:#ffffff !important;">Clean Up W-2 Payroll &amp; Tax Filings with Gusto &rarr;</a>
+                        <a href="https://bbux.me/D9xCZh2dE" target="_blank" rel="sponsored noopener" class="cta-btn" style="background:#059669; color:#ffffff !important;">Audit Wholesale Chemical &amp; Facility Costs at Warehouse 115 &rarr;</a>
+                    </div>
+                    <div style="font-size:11.5px; color:#64748b; margin-top:10px;">
+                        Disclosure: Some links above are affiliate partner links. PureWear Space may earn a commission at no extra cost to you. Valuation ranges are planning estimates—always verify with a CPA, licensed business appraiser, and environmental consultant.
+                    </div>
+                </div>
+            </section>
+
+            <section id="faq">
+                <h2>Frequently Asked Questions</h2>
+
+                <h3>What multiple do dry cleaners sell for in 2026?</h3>
+                <p>
+                    Single-location dry cleaners earning under $100,000 SDE generally trade between <strong>1.4x and 1.8x SDE</strong>. Established independent plants ($100k–$250k SDE) typically close at <strong>1.9x to 2.5x SDE</strong>, while modernized multi-store or delivery-route operations with clean environmental records can achieve <strong>2.5x to 3.5x SDE</strong>.
+                </p>
+
+                <h3>Does dry cleaner valuation include equipment and inventory?</h3>
+                <p>
+                    In Main Street SDE multiples, the operating furniture, fixtures, and equipment (FF&amp;E)—presses, boilers, conveyors, POS terminals, and cleaning machines—are <strong>included</strong> in the multiple-based price because the earnings cannot be generated without them. Unopened consumables (hangers, poly bags, solvent drums) are usually counted separately at wholesale cost at closing, while real estate is always valued separately via commercial appraisal.
+                </p>
+
+                <h3>How does rent percentage affect a dry cleaner's value?</h3>
+                <p>
+                    Healthy independent dry cleaners keep total occupancy cost (base rent + NNN/CAM) at or below <strong>8% to 12% of gross revenue</strong>. Once rent exceeds 15% of revenue—or if fewer than 3 years remain on the lease without renewal options—buyers either discount the multiple heavily or walk away because SBA lenders require the lease term (including options) to match the 10-year loan maturity.
+                </p>
+
+                <h3>How can I raise my dry cleaning business valuation 12–18 months before selling?</h3>
+                <p>
+                    Three moves deliver the fastest ROI before listing: (1) report 100% of revenue cleanly through POS and bank deposits so tax returns match claimed SDE; (2) renegotiate a fresh 5+5 year transferable lease with your landlord before going to market; and (3) grow recurring pickup/delivery routes or B2B accounts (hotels, wedding gown preservation, alteration contracts) to reduce reliance on walk-in counter traffic.
+                </p>
+
+                <h3>Related Cleaning &amp; Garment Business Financial Calculators</h3>
+                <ul>
+                    <li><a href="../expense-tracker/">Cleaning Business Profit Tracking &amp; Schedule C Expense Ledger</a> — track monthly income, supply expenses, and export tax-ready CSV ledgers.</li>
+                    <li><a href="../profit-margin-calculator/">Cleaning Business Payroll % &amp; Profit Margin Calculator</a> — benchmark loaded W-2 labor costs against revenue.</li>
+                    <li><a href="../sanitary-expense-accounting-calculator/">Janitorial Chart of Accounts &amp; Sanitary Supply Expense Ratio Calculator</a> — map chemical and consumable spend to IRS Schedule C lines.</li>
+                    <li><a href="../inventory-tracker/">Cleaning Supply Inventory Tracker</a> — track solvent, detergent, hanger, and consumable reorder points.</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Right Sticky Calculator -->
+        <aside class="omni-calculator-aside">
+            <div class="omni-calculator-widget omni-calculator-sticky">
+                <div class="omni-calc-header">
+                    <span class="omni-calc-title">Dry Cleaner Valuation Calculator</span>
+                    <span class="omni-calc-badge">SDE &amp; M&amp;A</span>
+                </div>
+
+                <div class="omni-group-title">1. Annual Financials (USD)</div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Annual Gross Revenue</span></div>
+                    <div class="omni-input-group">
+                        <span style="display:flex; align-items:center; padding:0 10px; font-size:13px; font-weight:700; color:var(--text-muted); background:var(--bg-surface); border-right:1px solid var(--border-light);">$</span>
+                        <input type="number" id="dcRevenue" class="omni-input" value="450000" min="10000" step="5000" oninput="calcDryCleanerVal()">
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Pre-Tax Net Profit (Tax Return)</span></div>
+                    <div class="omni-input-group">
+                        <span style="display:flex; align-items:center; padding:0 10px; font-size:13px; font-weight:700; color:var(--text-muted); background:var(--bg-surface); border-right:1px solid var(--border-light);">$</span>
+                        <input type="number" id="dcNetProfit" class="omni-input" value="62000" step="1000" oninput="calcDryCleanerVal()">
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>1 Working Owner's Salary + Taxes</span></div>
+                    <div class="omni-input-group">
+                        <span style="display:flex; align-items:center; padding:0 10px; font-size:13px; font-weight:700; color:var(--text-muted); background:var(--bg-surface); border-right:1px solid var(--border-light);">$</span>
+                        <input type="number" id="dcOwnerPay" class="omni-input" value="65000" min="0" step="1000" oninput="calcDryCleanerVal()">
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Depreciation, Amortization &amp; Interest</span></div>
+                    <div class="omni-input-group">
+                        <span style="display:flex; align-items:center; padding:0 10px; font-size:13px; font-weight:700; color:var(--text-muted); background:var(--bg-surface); border-right:1px solid var(--border-light);">$</span>
+                        <input type="number" id="dcDAInterest" class="omni-input" value="15000" min="0" step="500" oninput="calcDryCleanerVal()">
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Documented Add-Backs (One-Time / Personal)</span></div>
+                    <div class="omni-input-group">
+                        <span style="display:flex; align-items:center; padding:0 10px; font-size:13px; font-weight:700; color:var(--text-muted); background:var(--bg-surface); border-right:1px solid var(--border-light);">$</span>
+                        <input type="number" id="dcAddBacks" class="omni-input" value="6000" min="0" step="500" oninput="calcDryCleanerVal()">
+                    </div>
+                </div>
+
+                <div class="omni-group-title">2. Operational Multiple Adjusters</div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Business Model</span></div>
+                    <div class="omni-input-group">
+                        <select id="dcModel" class="omni-select" style="width:100%; border-left:none;" onchange="calcDryCleanerVal()">
+                            <option value="plant" selected>Single On-Site Plant</option>
+                            <option value="drop">Drop Store Only (Outsourced Plant)</option>
+                            <option value="hub">Hub Plant + Drop Stores / Multi-Unit</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Equipment &amp; Solvent Compliance</span></div>
+                    <div class="omni-input-group">
+                        <select id="dcSolvent" class="omni-select" style="width:100%; border-left:none;" onchange="calcDryCleanerVal()">
+                            <option value="0.20">Modern Hydrocarbon / Wet Clean (&lt;7 yrs, clean ESA)</option>
+                            <option value="0.00" selected>Maintained Plant (7–12 yrs, compliant)</option>
+                            <option value="-0.30">Aging Equipment (12+ yrs, CapEx due soon)</option>
+                            <option value="-0.55">Legacy Perc / Unresolved Environmental Risk</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Lease Term &amp; Occupancy Strength</span></div>
+                    <div class="omni-input-group">
+                        <select id="dcLease" class="omni-select" style="width:100%; border-left:none;" onchange="calcDryCleanerVal()">
+                            <option value="0.15">7–10+ yrs transferable lease, rent &le;10% sales</option>
+                            <option value="0.00" selected>4–6 yrs remaining, normal rent (10%–13%)</option>
+                            <option value="-0.40">Short lease (&lt;3 yrs) or high rent (&gt;15%)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Pickup Routes &amp; Commercial Accounts</span></div>
+                    <div class="omni-input-group">
+                        <select id="dcRoute" class="omni-select" style="width:100%; border-left:none;" onchange="calcDryCleanerVal()">
+                            <option value="0.30">High (&ge;25% recurring routes / B2B contracts)</option>
+                            <option value="0.10">Moderate (10%–24% delivery / accounts)</option>
+                            <option value="-0.05" selected>Counter Walk-In Only (&lt;10% routes)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="omni-group-title">3. Valuation Output</div>
+
+                <div class="omni-row result">
+                    <div class="omni-label"><span style="font-weight:700; color:var(--omni-blue);">Normalized SDE</span></div>
+                    <div class="omni-input-group">
+                        <input type="text" id="outSde" class="omni-input" readonly value="$148,000">
+                    </div>
+                </div>
+
+                <div class="omni-row result">
+                    <div class="omni-label"><span style="font-weight:700; color:var(--omni-blue);">Adjusted Valuation (Mid)</span></div>
+                    <div class="omni-input-group">
+                        <input type="text" id="outMidVal" class="omni-input" readonly value="$318,200">
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Low – High Valuation Range</span></div>
+                    <div class="omni-input-group">
+                        <input type="text" id="outRangeVal" class="omni-input" readonly value="$278,240 – $358,160">
+                    </div>
+                </div>
+
+                <div class="omni-row">
+                    <div class="omni-label"><span>Applied Multiple / Implied Rev. Multiple</span></div>
+                    <div class="omni-input-group">
+                        <input type="text" id="outMultiples" class="omni-input" readonly value="2.15x SDE | 0.71x Rev">
+                    </div>
+                </div>
+
+                <div class="omni-group-title">4. Export &amp; Actions</div>
+                <div class="omni-footer-actions">
+                    <button type="button" class="omni-action-btn omni-print-btn" onclick="window.print()">🖨️ Print PDF</button>
+                    <button type="button" class="omni-action-btn" onclick="exportValuationCSV()">📊 Export CSV</button>
+                    <button type="button" class="omni-action-btn" onclick="copyValuationSummary()">📋 Copy</button>
+                    <button type="button" class="omni-action-btn" onclick="resetValuation()">↺ Reset</button>
+                </div>
+
+                <div class="omni-feedback-box">
+                    <span>Was this dry cleaner valuation model helpful?</span>
+                    <div class="omni-feedback-btns">
+                        <button type="button" class="omni-feedback-btn" onclick="showToast('Thanks for your feedback!')">👍 Yes</button>
+                        <button type="button" class="omni-feedback-btn" onclick="showToast('Feedback recorded.')">👎 No</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+
+    <div id="toastNotification" class="toast-notification"></div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <div class="footer-brand">Pure<span style="color: var(--omni-blue);">Wear</span> Calculators</div>
+                <div style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">Precision operational &amp; financial calculators for cleaning and garment-care businesses.</div>
+            </div>
+            <div class="footer-links">
+                <a href="../../index.html">Home</a>
+                <a href="../index.html">All Calculators</a>
+                <a href="../../resources.html">Resources</a>
+                <a href="../../about.html">About</a>
+                <a href="../../contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PureWear Space. Planning estimates only — confirm financials, lease transfer terms, and environmental compliance with licensed advisors.</p>
+        </div>
+    </footer>
+
+    <script>
+        function fmtUsd(n) {
+            const sign = n < 0 ? '-' : '';
+            return sign + '$' + Math.round(Math.abs(n)).toLocaleString('en-US');
+        }
+
+        function calcDryCleanerVal() {
+            const rev = Math.max(1, parseFloat(document.getElementById('dcRevenue').value) || 0);
+            const netProfit = parseFloat(document.getElementById('dcNetProfit').value) || 0;
+            const ownerPay = parseFloat(document.getElementById('dcOwnerPay').value) || 0;
+            const daInt = parseFloat(document.getElementById('dcDAInterest').value) || 0;
+            const addBacks = parseFloat(document.getElementById('dcAddBacks').value) || 0;
+
+            const sde = netProfit + ownerPay + daInt + addBacks;
+            const sdeMargin = (sde / rev) * 100;
+
+            // Base tier multiple from IBBA / BizBuySell brackets
+            let baseMult = 2.20;
+            if (sde < 100000) baseMult = 1.65;
+            else if (sde <= 250000) baseMult = 2.20;
+            else if (sde <= 500000) baseMult = 2.85;
+            else baseMult = 3.40;
+
+            const model = document.getElementById('dcModel').value;
+            let modelAdj = 0;
+            if (model === 'drop') modelAdj = -0.10;
+            if (model === 'hub') modelAdj = 0.25;
+
+            const solventAdj = parseFloat(document.getElementById('dcSolvent').value) || 0;
+            const leaseAdj = parseFloat(document.getElementById('dcLease').value) || 0;
+            const routeAdj = parseFloat(document.getElementById('dcRoute').value) || 0;
+
+            const netAdj = modelAdj + solventAdj + leaseAdj + routeAdj;
+            const finalMult = Math.max(1.00, Math.min(4.50, baseMult + netAdj));
+            const lowMult = Math.max(0.85, finalMult - 0.25);
+            const highMult = Math.min(4.80, finalMult + 0.25);
+
+            const midVal = Math.max(0, sde * finalMult);
+            const lowVal = Math.max(0, sde * lowMult);
+            const highVal = Math.max(0, sde * highMult);
+            const revMult = midVal / rev;
+
+            // Indicative SBA 7(a): 90% LTV, 10-year term, ~10.25% rate (~1.335% monthly payment factor -> 16.02% annual debt service of loan)
+            const loanAmt = midVal * 0.90;
+            const annualDebt = loanAmt * 0.1602;
+            const buyerDraw = Math.min(ownerPay > 0 ? ownerPay : 60000, sde * 0.45);
+            const cashForDebt = Math.max(0, sde - buyerDraw);
+            const dscr = annualDebt > 0 ? (cashForDebt / annualDebt) : 0;
+            const dscrStatus = dscr >= 1.35 ? 'Bankable' : (dscr >= 1.15 ? 'Tight — Needs Seller Note' : 'Below 1.25x SBA Floor');
+
+            // Update aside outputs
+            document.getElementById('outSde').value = fmtUsd(sde);
+            document.getElementById('outMidVal').value = fmtUsd(midVal);
+            document.getElementById('outRangeVal').value = fmtUsd(lowVal) + ' – ' + fmtUsd(highVal);
+            document.getElementById('outMultiples').value = finalMult.toFixed(2) + 'x SDE | ' + revMult.toFixed(2) + 'x Rev';
+
+            // Update dashboard cards
+            document.getElementById('midValCard').textContent = fmtUsd(midVal);
+            document.getElementById('rangeValCard').textContent = 'Range: ' + fmtUsd(lowVal) + ' – ' + fmtUsd(highVal);
+            document.getElementById('sdeValCard').textContent = fmtUsd(sde);
+            document.getElementById('sdeMarginCard').textContent = 'SDE Margin: ' + sdeMargin.toFixed(1) + '% of revenue';
+            document.getElementById('multValCard').textContent = finalMult.toFixed(2) + 'x';
+            const adjSign = netAdj >= 0 ? '+' : '-';
+            document.getElementById('multNoteCard').textContent = 'Base ' + baseMult.toFixed(2) + 'x ' + adjSign + ' ' + Math.abs(netAdj).toFixed(2) + 'x adjusters';
+            document.getElementById('revMultCard').textContent = revMult.toFixed(2) + 'x';
+            document.getElementById('sbaCheckCard').textContent = 'SBA 7(a) Est. DSCR: ' + dscr.toFixed(2) + 'x (' + dscrStatus + ')';
+        }
+
+        function exportValuationCSV() {
+            const rows = [
+                ['Metric', 'Value'],
+                ['Annual Gross Revenue', document.getElementById('dcRevenue').value],
+                ['Pre-Tax Net Profit', document.getElementById('dcNetProfit').value],
+                ['Owner Salary & Payroll Taxes', document.getElementById('dcOwnerPay').value],
+                ['Depreciation Amortization & Interest', document.getElementById('dcDAInterest').value],
+                ['Documented Add-Backs', document.getElementById('dcAddBacks').value],
+                ['Normalized SDE', document.getElementById('outSde').value],
+                ['Adjusted Valuation (Mid)', document.getElementById('outMidVal').value],
+                ['Low - High Valuation Range', document.getElementById('outRangeVal').value],
+                ['Multiples', document.getElementById('outMultiples').value],
+                ['SBA DSCR Check', document.getElementById('sbaCheckCard').textContent]
+            ];
+            const csv = rows.map(r => r.map(c => '"' + String(c).replace(/"/g, '""') + '"').join(',')).join('\n');
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'dry_cleaner_valuation_' + new Date().toISOString().split('T')[0] + '.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Valuation worksheet CSV downloaded!');
+        }
+
+        function copyValuationSummary() {
+            const text = 'DRY CLEANER VALUATION SUMMARY\n'
+                + 'Normalized SDE: ' + document.getElementById('outSde').value + '\n'
+                + 'Estimated Value (Mid): ' + document.getElementById('outMidVal').value + '\n'
+                + 'Range: ' + document.getElementById('outRangeVal').value + '\n'
+                + 'Multiples: ' + document.getElementById('outMultiples').value + '\n'
+                + document.getElementById('sbaCheckCard').textContent + '\n'
+                + 'Source: https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/';
+            navigator.clipboard.writeText(text).then(() => showToast('Valuation summary copied!'));
+        }
+
+        function resetValuation() {
+            document.getElementById('dcRevenue').value = 450000;
+            document.getElementById('dcNetProfit').value = 62000;
+            document.getElementById('dcOwnerPay').value = 65000;
+            document.getElementById('dcDAInterest').value = 15000;
+            document.getElementById('dcAddBacks').value = 6000;
+            document.getElementById('dcModel').value = 'plant';
+            document.getElementById('dcSolvent').value = '0.00';
+            document.getElementById('dcLease').value = '0.00';
+            document.getElementById('dcRoute').value = '-0.05';
+            calcDryCleanerVal();
+            showToast('Valuation calculator reset.');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            if (!toast) return;
+            toast.innerText = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+
+        window.addEventListener('DOMContentLoaded', calcDryCleanerVal);
+    </script>
+</body>
+</html>
