@@ -107,7 +107,7 @@
         var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('bbux.me') !== -1 || href.indexOf('purewearspace.com') !== -1) {
+        if (href.indexOf('bbux.me') !== -1) {
           gtag('event', 'affiliate_click', {
             link_url: href,
             link_text: (a.textContent || '').trim().slice(0, 80),
@@ -121,8 +121,8 @@
 
     <!-- 顶部主店引流条 -->
     <div class="top-notice-bar">
-        <span>👕 High-Mobility Cleaning Uniforms & Bleach-Resistant Aprons:</span>
-        <a href="https://purewearspace.com" target="_blank" rel="noopener">Explore PureWear Official Store →</a>
+        <span>📊 Free 2026 Commercial Cleaning Calculators &amp; Open ISSA/OSHA Datasets:</span>
+        <a href="/tools/" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Browse All 32 Free Tools &rarr;</a>
     </div>
 
     <!-- 导航栏 (Omni 风格) -->
@@ -132,7 +132,7 @@
             <a href="../../index.html" class="nav-link">Home</a>
             <a href="../index.html" class="nav-link active">All Calculators</a>
             <a href="../../resources.html" class="nav-link">Resources</a>
-            <a href="https://purewearspace.com" target="_blank" rel="noopener" class="nav-shop-btn">🛍️ Shop Workwear</a>
+            <a href="/tools/" class="nav-shop-btn">🧰 All 32 Tools</a>
         </div>
     </nav>
 
@@ -409,7 +409,7 @@
                 <a href="../../index.html">Home</a>
                 <a href="../index.html">All Calculators</a>
                 <a href="../../resources.html">Resources</a>
-                <a href="https://purewearspace.com" target="_blank" rel="noopener">Official Workwear Store</a>
+                <a href="https://github.com/wcy150817-ai/cleaning-ops-benchmarks" target="_blank" rel="noopener">Open Benchmarks (GitHub)</a>
             </div>
         </div>
         <div class="footer-bottom">

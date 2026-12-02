@@ -299,7 +299,7 @@ html, body {
         var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('bbux.me') !== -1 || href.indexOf('purewearspace.com') !== -1) {
+        if (href.indexOf('bbux.me') !== -1) {
           gtag('event', 'affiliate_click', {
             link_url: href,
             link_text: (a.textContent || '').trim().slice(0, 80),
@@ -319,7 +319,7 @@ html, body {
     <!-- Main Navigation Header -->
     <header class="navbar" style="border-bottom:1px solid #E2E8F0; background:#FFFFFF; padding:16px 24px;">
         <div style="max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center;">
-            <a href="https://purewearspace.com" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
+            <a href="https://tool.purewearspace.com/" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
                 <span style="font-size:1.5rem;">✨</span>
                 <span style="font-weight:800; font-size:1.25rem; color:#0F172A; letter-spacing:-0.02em;">PureWear Space</span>
             </a>

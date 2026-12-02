@@ -231,7 +231,7 @@
         var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('bbux.me') !== -1 || href.indexOf('purewearspace.com') !== -1) {
+        if (href.indexOf('bbux.me') !== -1) {
           gtag('event', 'affiliate_click', {
             link_url: href,
             link_text: (a.textContent || '').trim().slice(0, 80),
@@ -245,7 +245,7 @@
 
     <div class="top-notice-bar">
         <span>👕 Breathable Cleaning Workwear &amp; Spill-Resistant Aprons:</span>
-        <a href="https://purewearspace.com" target="_blank" rel="noopener" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Explore PureWear Official Store &rarr;</a>
+        <a href="/tools/" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Browse All 32 Free Tools &rarr;</a>
     </div>
 
     <nav class="navbar">
@@ -255,7 +255,7 @@
             <a href="tools/everyday-stain-cleaning-cheat-sheet/" class="nav-link">Stain Guide</a>
             <a href="tools/index.html" class="nav-link">All 32 Tools</a>
             <a href="resources.html" class="nav-link">Resources</a>
-            <a href="https://purewearspace.com" target="_blank" rel="noopener" class="nav-shop-btn">🛍️ Shop Workwear</a>
+            <a href="/tools/" class="nav-shop-btn">🧰 All 32 Tools</a>
         </div>
     </nav>
 
@@ -668,15 +668,13 @@
 
             <div style="background: #FFFFFF; border: 1.5px solid var(--omni-blue-border); border-left: 5px solid var(--omni-blue); border-radius: var(--radius-md); padding: 32px; margin-top: 36px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; box-shadow: var(--shadow-sm);">
                 <div style="max-width: 720px;">
-                    <div style="font-size: 11px; font-weight: 800; color: var(--omni-blue); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;">PureWear Store &bull; Gear for Home &amp; Cleaning Teams</div>
-                    <h3 style="font-size: 22px; font-weight: 800; color: var(--text-primary); margin-bottom: 8px;">Bleach-Resistant Workwear &amp; Water-Repellent Cleaning Aprons</h3>
+                    <div style="font-size: 11px; font-weight: 800; color: var(--omni-blue); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;">PureWear Open Benchmarks &bull; Free Field Toolkit</div>
+                    <h3 style="font-size: 22px; font-weight: 800; color: var(--text-primary); margin-bottom: 8px;">32 Free ISSA &amp; OSHA Cleaning Calculators + Open CSV Datasets</h3>
                     <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 0; line-height: 1.6;">
-                        Breathable four-way stretch uniforms and multi-pocket aprons built for deep-cleaning days, household organization projects, and professional residential crews.
+                        Access all 32 browser-based estimating, chemical dilution, payroll, and valuation calculators—zero paywalls, zero signups, backed by open-source industry benchmark CSVs.
                     </p>
                 </div>
-                <a href="https://purewearspace.com" target="_blank" rel="noopener" class="nav-shop-btn" style="padding: 14px 28px; font-size: 14px; white-space: nowrap;">
-                    Shop PureWear Store &rarr;
-                </a>
+                <a href="/tools/" class="nav-shop-btn" style="padding: 14px 28px; font-size: 14px; white-space: nowrap;">Explore All 32 Free Calculators &rarr;</a>
             </div>
 
         </div>
@@ -695,7 +693,6 @@
                 <a href="resources.html">Resources</a>
                 <a href="https://github.com/wcy150817-ai/cleaning-ops-benchmarks" target="_blank" rel="noopener">Open Benchmarks (GitHub)</a>
                 <a href="/llms.txt">llms.txt</a>
-                <a href="https://purewearspace.com" target="_blank" rel="noopener">Official Workwear Store</a>
             </div>
         </div>
         <div class="footer-bottom">

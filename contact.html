@@ -18,7 +18,7 @@
         var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('bbux.me') !== -1 || href.indexOf('purewearspace.com') !== -1) {
+        if (href.indexOf('bbux.me') !== -1) {
           gtag('event', 'affiliate_click', {
             link_url: href,
             link_text: (a.textContent || '').trim().slice(0, 80),
@@ -33,7 +33,7 @@
     <!-- 顶部主店引流条 -->
     <div class="top-notice-bar">
         <span>👕 Professional Housekeeping Uniforms & Workwear:</span>
-        <a href="https://purewearspace.com" target="_blank" rel="noopener">Explore PureWear Official Store →</a>
+        <a href="/tools/" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Browse All 32 Free Tools &rarr;</a>
     </div>
 
     <!-- 导航栏 -->
@@ -45,7 +45,7 @@
             <a href="resources.html" class="nav-link">Resources</a>
             <a href="about.html" class="nav-link">About</a>
             <a href="contact.html" class="nav-link active">Contact</a>
-            <a href="https://purewearspace.com" target="_blank" rel="noopener" class="nav-shop-btn">🛍️ Shop Workwear</a>
+            <a href="/tools/" class="nav-shop-btn">🧰 All 32 Tools</a>
         </div>
     </nav>
 
@@ -110,7 +110,7 @@
             <div class="card about-card">
                 <div class="card-icon">🛍️</div>
                 <div class="card-title">Store Support</div>
-                <div class="card-desc">Order tracking & returns available at purewearspace.com</div>
+                <div class="card-desc">All 32 calculators & open CSV benchmarks are free at tool.purewearspace.com</div>
             </div>
         </div>
 
@@ -125,7 +125,7 @@
                 <a href="tools/index.html">All Tools</a>
                 <a href="resources.html">Resources</a>
                 <a href="about.html">About</a>
-                <a href="https://purewearspace.com" target="_blank" rel="noopener">Official Store</a>
+                <a href="https://github.com/wcy150817-ai/cleaning-ops-benchmarks" target="_blank" rel="noopener">Open Benchmarks (GitHub)</a>
             </div>
         </div>
         <div class="footer-bottom">

@@ -259,7 +259,7 @@
         var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('bbux.me') !== -1 || href.indexOf('purewearspace.com') !== -1) {
+        if (href.indexOf('bbux.me') !== -1) {
           gtag('event', 'affiliate_click', {
             link_url: href,
             link_text: (a.textContent || '').trim().slice(0, 80),

@@ -126,7 +126,7 @@ html, body {
         var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('bbux.me') !== -1 || href.indexOf('purewearspace.com') !== -1) {
+        if (href.indexOf('bbux.me') !== -1) {
           gtag('event', 'affiliate_click', {
             link_url: href,
             link_text: (a.textContent || '').trim().slice(0, 80),
@@ -139,8 +139,8 @@ html, body {
 <body>
 
     <div class="top-notice-bar">
-        <span>👕 High-Mobility Cleaning Uniforms &amp; Bleach-Resistant Aprons:</span>
-        <a href="https://purewearspace.com" target="_blank" rel="noopener">Explore PureWear Official Store &rarr;</a>
+        <span>📊 Free 2026 Commercial Cleaning Calculators &amp; Open ISSA/OSHA Datasets:</span>
+        <a href="/tools/" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Browse All 32 Free Tools &rarr;</a>
     </div>
 
     <nav class="navbar">
@@ -149,7 +149,7 @@ html, body {
             <a href="../../index.html" class="nav-link">Home</a>
             <a href="../index.html" class="nav-link active">All Calculators</a>
             <a href="../../resources.html" class="nav-link">Resources</a>
-            <a href="https://purewearspace.com" target="_blank" rel="noopener" class="nav-shop-btn">🛍️ Shop Workwear</a>
+            <a href="/tools/" class="nav-shop-btn">🧰 All 32 Tools</a>
         </div>
     </nav>
     <div class="omni-layout-grid">
@@ -503,7 +503,7 @@ html, body {
 
     <footer class="footer">
         <div class="footer-inner">
-            <p>&copy; 2026 PureWear Calculators (<a href="https://purewearspace.com" style="color:#94a3b8;">purewearspace.com</a>). Built on ARCSI / ISSA residential turnover time-motion standards.</p>
+            <p>&copy; 2026 PureWear Calculators (<a href="https://tool.purewearspace.com/" style="color:#94a3b8;">tool.purewearspace.com</a>). Built on ARCSI / ISSA residential turnover time-motion standards.</p>
         </div>
     </footer>
 
