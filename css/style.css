@@ -142,12 +142,19 @@ a {
 
 .nav-shop-btn {
   background: var(--color-primary);
-  color: white;
-  padding: 8px 16px;
-  border-radius: var(--radius-input);
+  color: #ffffff !important;
+  padding: 9px 16px;
+  border-radius: 8px;
   text-decoration: none;
   font-weight: 600;
   font-size: 13.4px;
+  line-height: 1.25;
+  height: auto;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
 }
 
 .omni-layout-grid {
@@ -312,8 +319,11 @@ a {
 .omni-input-group {
   display: flex;
   align-items: center;
-  gap: 8px;
-  width: 180px;
+  gap: 6px;
+  width: 204px;
+  max-width: 100%;
+  min-width: 0;
+  flex-shrink: 0;
 }
 
 .omni-input, .omni-select {
@@ -382,16 +392,29 @@ a {
 .omni-feedback-btns {
   display: flex;
   justify-content: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
 }
 
 .omni-feedback-btn {
-  background: none;
+  background: var(--bg-white);
   border: var(--border-input);
-  border-radius: 50%;
-  width: 32px;
-  height: 32px;
+  border-radius: 999px;
+  width: auto;
+  height: auto;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-text-primary);
   cursor: pointer;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.omni-feedback-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
 }
 
 .omni-tooltip-btn {
@@ -885,11 +908,53 @@ a {
   position: fixed;
   bottom: 24px;
   right: 24px;
-  background: var(--bg-white);
-  padding: 16px 24px;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 12px 20px;
   border-radius: var(--radius-widget);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
   z-index: 1000;
+  font-size: 13px;
+  font-weight: 600;
+  display: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.toast-notification.show {
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Global mobile overflow & responsive grid safety across all 33 tools */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+.omni-layout-grid, .omni-article, .omni-calculator-aside, .omni-calculator-widget, .omni-math-block, .omni-case-study, .omni-row, .omni-input-group, .omni-input, select.omni-select {
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.omni-input {
+  min-width: 56px;
+}
+.omni-table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+.omni-math-equation {
+  overflow-x: auto;
+  max-width: 100%;
+  word-break: break-word;
+  font-size: 14px;
+  line-height: 1.75;
+  text-align: left;
 }
 
 .modal-overlay {

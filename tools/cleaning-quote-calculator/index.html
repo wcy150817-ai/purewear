@@ -149,6 +149,7 @@ html, body {
         }
       });
     </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
 <body>
 
@@ -328,7 +329,7 @@ html, body {
             </div>
             <h2 id="commercial-bidding">4. Commercial Cleaning Estimate Calculator: Bidding Offices, Clinics &amp; Retail by Production Rate</h2>
             <p>
-                When commercial property managers search for a <strong>commercial cleaning estimate calculator</strong> or a <strong>commercial cleaning cost calculator</strong>, they are evaluating bids across monthly contract frequencies (typically <code>1&times;/week</code>, <code>3&times;/week</code>, or <code>5&times;/week</code>等于 <code>21.67 nights/month</code>). Unlike residential homes, commercial buildings feature vast open floor areas punctuated by high-density multi-stall restrooms.
+                When commercial property managers search for a <strong>commercial cleaning estimate calculator</strong> or a <strong>commercial cleaning cost calculator</strong>, they are evaluating bids across monthly contract frequencies (typically <code>1&times;/week</code>, <code>3&times;/week</code>, or <code>5&times;/week</code> = <code>21.67 nights/month</code>). Unlike residential homes, commercial buildings feature vast open floor areas punctuated by high-density multi-stall restrooms.
             </p>
 
             <div class="omni-table-wrapper">
@@ -507,25 +508,23 @@ html, body {
                     </div>
                 </div>
 
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-                    <div class="omni-row">
-                        <div class="omni-label">
-                            <span>Bedrooms / Zones</span>
-                        </div>
-                        <div class="omni-input-group">
-                            <input type="number" id="bedsInput" class="omni-input" value="3" min="0" max="50" step="1" oninput="calculateQuote()">
-                            <span style="display:flex; align-items:center; padding:0 10px; font-size:12px; font-weight:600; color:var(--text-muted); background:var(--bg-surface); border-left:1px solid var(--border-light);">rooms</span>
-                        </div>
+                <div class="omni-row">
+                    <div class="omni-label">
+                        <span>Bedrooms / Zones</span>
                     </div>
+                    <div class="omni-input-group">
+                        <input type="number" id="bedsInput" class="omni-input" value="3" min="0" max="50" step="1" oninput="calculateQuote()">
+                        <span style="display:flex; align-items:center; padding:0 10px; font-size:12px; font-weight:600; color:var(--text-muted); background:var(--bg-surface); border-left:1px solid var(--border-light);">rooms</span>
+                    </div>
+                </div>
 
-                    <div class="omni-row">
-                        <div class="omni-label">
-                            <span>Bathrooms / Restrooms</span>
-                        </div>
-                        <div class="omni-input-group">
-                            <input type="number" id="bathsInput" class="omni-input" value="2.0" min="0.5" max="50" step="0.5" oninput="calculateQuote()">
-                            <span style="display:flex; align-items:center; padding:0 10px; font-size:12px; font-weight:600; color:var(--text-muted); background:var(--bg-surface); border-left:1px solid var(--border-light);">baths</span>
-                        </div>
+                <div class="omni-row">
+                    <div class="omni-label">
+                        <span>Bathrooms / Restrooms</span>
+                    </div>
+                    <div class="omni-input-group">
+                        <input type="number" id="bathsInput" class="omni-input" value="2.0" min="0.5" max="50" step="0.5" oninput="calculateQuote()">
+                        <span style="display:flex; align-items:center; padding:0 10px; font-size:12px; font-weight:600; color:var(--text-muted); background:var(--bg-surface); border-left:1px solid var(--border-light);">baths</span>
                     </div>
                 </div>
 

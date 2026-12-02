@@ -166,6 +166,7 @@ html, body {
         }
       });
     </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
 <body>
 
@@ -309,7 +310,7 @@ html, body {
                             </tr>
                             <tr>
                                 <td><strong>2. Flat / Equal Split</strong></td>
-                                <td>Total tip pool divided equally by the number of technician heads (\(\text{Pool} / N\)).</td>
+                                <td>Total tip pool divided equally by the number of technician heads ((Pool &divide; N)).</td>
                                 <td>Fixed 2-person cleaning pairs who ride together, arrive together, and depart together.</td>
                                 <td><strong>High for identical shifts;</strong> toxic if one technician arrives late or works fewer hours.</td>
                                 <td>Low (simple mental division).</td>
@@ -334,13 +335,13 @@ html, body {
                         <span>📐 EQUITABLE HOURS-WEIGHTED TIP POOL EQUATIONS</span>
                     </div>
                     <div class="omni-math-equation">
-                        \text{Total Team Hours } (H_{\text{total}}) = \sum_{i=1}^{n} H_i = H_1 + H_2 + \dots + H_n<br>
-                        \text{Hourly Tip Rate } (R_{\text{tip}}) = \frac{\text{Total Tip Pool } (T)}{H_{\text{total}}}<br>
-                        \text{Individual Technician Payout } (P_i) = H_i \times R_{\text{tip}}
+                        <strong>Total Team Hours (H<sub>total</sub>)</strong> = H<sub>1</sub> + H<sub>2</sub> + &hellip; + H<sub>n</sub><br>
+                        <strong>Hourly Tip Rate (R<sub>tip</sub>)</strong> = Total Tip Pool (T) &divide; H<sub>total</sub><br>
+                        <strong>Individual Technician Payout (P<sub>i</sub>)</strong> = H<sub>i</sub> &times; R<sub>tip</sub>
                     </div>
                     <div style="font-size: 12px; color: #664D1B; line-height: 1.6;">
                         <strong>Mathematical Constraints &amp; Balance Verification:</strong><br>
-                        • <strong>Conservation of Capital:</strong> \(\sum_{i=1}^n P_i = T\) (The sum of all payouts must identically equal the total collected tip pool).<br>
+                        • <strong>Conservation of Capital:</strong> <strong>&Sigma; P<sub>i</sub> = T</strong> (The sum of all payouts must identically equal the total collected tip pool).<br>
                         • <strong>Handling Cent Rounding Remainders:</strong> When division leaves fractional cents (e.g., $45.333), round down to the nearest cent and award the surplus 1–2 cents to the technician with the single highest logged hour count, or deposit the remainder into a dedicated team breakroom fund.<br>
                         • <strong>Overtime Compatibility:</strong> Overtime premium multipliers (1.5x) apply to base hourly wages, not tip pools. Tips remain strictly weighted by physical hours worked on site.
                     </div>
@@ -408,15 +409,15 @@ html, body {
                     </div>
                     <div class="omni-case-step">
                         <div class="omni-step-num">1</div>
-                        <div><strong>Shift Logging:</strong> Lead cleaner Sarah works 7.0 hours (full prep, cleaning, client inspection); second cleaner Michael works 5.0 hours; part-time assistant Chloe arrives for 3.0 hours to finish detailing. Total Team Hours = \(7.0 + 5.0 + 3.0 = \mathbf{15.0\text{ hours}}\).</div>
+                        <div><strong>Shift Logging:</strong> Lead cleaner Sarah works 7.0 hours (full prep, cleaning, client inspection); second cleaner Michael works 5.0 hours; part-time assistant Chloe arrives for 3.0 hours to finish detailing. Total Team Hours = <strong>7.0 + 5.0 + 3.0 = 15.0 hours</strong>.</div>
                     </div>
                     <div class="omni-case-step">
                         <div class="omni-step-num">2</div>
-                        <div><strong>Hourly Tip Rate Calculation:</strong> \(R_{\text{tip}} = \$150.00 \div 15.0\text{ hrs} = \mathbf{\$10.00/\text{hr}}\).</div>
+                        <div><strong>Hourly Tip Rate Calculation:</strong> <strong>R<sub>tip</sub> = $150.00 &divide; 15.0 hrs = $10.00/hr</strong>.</div>
                     </div>
                     <div class="omni-case-step">
                         <div class="omni-step-num">3</div>
-                        <div><strong>Individual Distribution:</strong> Sarah receives \(7.0 \times \$10.00 = \mathbf{\$70.00}\); Michael receives \(5.0 \times \$10.00 = \mathbf{\$50.00}\); Chloe receives \(3.0 \times \$10.00 = \mathbf{\$30.00}\).</div>
+                        <div><strong>Individual Distribution:</strong> Sarah receives <strong>7.0 &times; $10.00 = $70.00</strong>; Michael receives <strong>5.0 &times; $10.00 = $50.00</strong>; Chloe receives <strong>3.0 &times; $10.00 = $30.00</strong>.</div>
                     </div>
                     <div class="omni-case-step">
                         <div class="omni-step-num">4</div>
@@ -431,15 +432,15 @@ html, body {
                     </div>
                     <div class="omni-case-step">
                         <div class="omni-step-num">1</div>
-                        <div><strong>Shift Logging:</strong> A property management firm awards a $320 quarterly holiday tip to a night cleaning team. Cleaner A logged 42.0 hours; Cleaner B logged 38.0 hours; Cleaner C logged 20.0 hours. Total = \(\mathbf{100.0\text{ hours}}\).</div>
+                        <div><strong>Shift Logging:</strong> A property management firm awards a $320 quarterly holiday tip to a night cleaning team. Cleaner A logged 42.0 hours; Cleaner B logged 38.0 hours; Cleaner C logged 20.0 hours. Total = <strong>100.0 hours</strong>.</div>
                     </div>
                     <div class="omni-case-step">
                         <div class="omni-step-num">2</div>
-                        <div><strong>Hourly Tip Rate:</strong> \(R_{\text{tip}} = \$320.00 \div 100.0 = \mathbf{\$3.20/\text{hr}}\).</div>
+                        <div><strong>Hourly Tip Rate:</strong> <strong>R<sub>tip</sub> = $320.00 &divide; 100.0 = $3.20/hr</strong>.</div>
                     </div>
                     <div class="omni-case-step">
                         <div class="omni-step-num">3</div>
-                        <div><strong>Disbursement:</strong> Cleaner A = \(42.0 \times \$3.20 = \mathbf{\$134.40}\); Cleaner B = \(38.0 \times \$3.20 = \mathbf{\$121.60}\); Cleaner C = \(20.0 \times \$3.20 = \mathbf{\$64.00}\). Total sum = \$320.00.</div>
+                        <div><strong>Disbursement:</strong> Cleaner A = <strong>42.0 &times; $3.20 = $134.40</strong>; Cleaner B = <strong>38.0 &times; $3.20 = $121.60</strong>; Cleaner C = <strong>20.0 &times; $3.20 = $64.00</strong>. Total sum = \$320.00.</div>
                     </div>
                 </div>
             </div>

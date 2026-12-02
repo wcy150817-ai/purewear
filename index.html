@@ -244,7 +244,7 @@
 <body>
 
     <div class="top-notice-bar">
-        <span>👕 Breathable Cleaning Workwear &amp; Spill-Resistant Aprons:</span>
+        <span>📊 Free 2026 Commercial Cleaning Calculators &amp; Open ISSA/OSHA Datasets:</span>
         <a href="/tools/" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Browse All 32 Free Tools &rarr;</a>
     </div>
 
@@ -263,7 +263,7 @@
         <div class="editorial-hero-inner">
             <div>
                 <div class="editorial-kicker">
-                    EVERYDAY HOME CARE &bull; 30 FREE CLEANING CALCULATORS
+                    EVERYDAY HOME CARE &bull; 32 FREE CLEANING CALCULATORS
                 </div>
                 <h1 class="editorial-hero-title">
                     Smarter Surface Care &amp; Exact Cleaning Math—Without Ruining Finishes
@@ -275,15 +275,16 @@
                     <a href="tools/everyday-stain-cleaning-cheat-sheet/" class="editorial-btn-primary">
                         Open Everyday Stain &amp; Surface Guide &rarr;
                     </a>
-                    <a href="#section-pricing" class="editorial-btn-secondary">
-                        Browse 30 Pro Calculators
+                    <a href="/tools/" class="editorial-btn-secondary">
+                        Browse All 32 Pro Calculators
                     </a>
                 </div>
 
                 <div class="omni-search-wrapper" style="max-width: 100%; margin: 18px 0 12px;">
-                    <div class="omni-search-container" style="margin: 0;">
+                    <div class="omni-search-container" style="margin: 0; position: relative;">
                         <span class="omni-search-icon">🔍</span>
-                        <input type="text" id="homeSearch" class="omni-search-input" aria-label="Search 30 cleaning calculators and stain guides" title="Type stain, marble, quote, dilution, payroll, or schedule" oninput="handleHomeSearch(this.value)">
+                        <input type="text" id="homeSearch" class="omni-search-input" aria-label="Search 32 cleaning calculators and stain guides" title="Type stain, marble, quote, dilution, payroll, or dry cleaner" oninput="handleHomeSearch(this.value); var h=document.getElementById('homeSearchHint'); if(h) h.style.display=this.value?'none':'block';">
+                        <span id="homeSearchHint" onclick="document.getElementById('homeSearch').focus()" style="position:absolute; left:64px; top:50%; transform:translateY(-50%); color:#94a3b8; font-size:14px; pointer-events:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:calc(100% - 84px);">Search 32 tools (quote, dilution, stain, payroll, dry cleaner)...</span>
                     </div>
                 </div>
                 <div class="omni-search-tags" style="justify-content: flex-start;">
