@@ -1,4 +1,4 @@
-// js/tools-data.js - Complete 14 Cleaning Business Calculators & Utilities
+// js/tools-data.js - Complete 32 Cleaning Business Calculators & Utilities
 
 const TOOLS_DATA = [
     {
@@ -210,16 +210,6 @@ const TOOLS_DATA = [
         tag: 'New',
         featured: true,
         url: '/tools/square-foot-vs-hourly/'
-    },
-    {
-        id: 'tip-calculator',
-        title: 'Fair Tip Splitter Calculator for Cleaning Teams',
-        icon: '💵',
-        desc: 'Split cleaning crew tip pools fairly based on actual shift hours worked, IRS Form 4070 compliance, and FLSA labor rules.',
-        category: 'pricing',
-        tag: 'New',
-        featured: true,
-        url: '/tools/tip-calculator/'
     },
     {
         id: 'cleaning-estimate-widget',
