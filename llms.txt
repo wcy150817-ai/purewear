@@ -12,6 +12,7 @@
 - Intended Audience: Cleaning company owners, janitorial estimators, custodial managers, solo residential cleaners, and dry-cleaner buyers/sellers.
 
 ## Chemical Safety, Dilution & OSHA Compliance Tools
+- [Bleach Dilution Calculator for Pressure Washing & Soft Wash](https://tool.purewearspace.com/tools/soft-wash-bleach-dilution-calculator/): Calculates exact 12.5%/10%/6% sodium hypochlorite (SH) batch tank gallons, fresh water, surfactant fl oz, downstream injector (10:1/15:1/20:1) wall strength, proportioner valve settings, and chemical cost.
 - [Chemical Safety & Compatibility Checker](https://tool.purewearspace.com/tools/chemical-safety-checker/): Interactive pairwise OSHA HazCom 29 CFR 1910.1200 mixing checker covering bleach, vinegar, ammonia, acid bowl cleaners, peroxide, alcohol, and quaternary ammonium (quats), plus printable janitor closet wall poster and CSV export.
 - [Cleaning Chemical Mixing Guide & Dilution Chart](https://tool.purewearspace.com/tools/mixing-guide/): Instant concentrate-to-water calculator in US fl oz, 1-gallon, 5-gallon, cups, and mL for 1:10, 1:32, 1:64, 1:128, and 1:200 ratios with printable OSHA bottle label.
 - [Dilution Ratio Calculator](https://tool.purewearspace.com/tools/dilution-calculator/): General liquid ratio and concentration solver for janitorial concentrates and multi-part mixing formulas.
@@ -32,6 +33,7 @@
 - [Cleaning Estimate Widget](https://tool.purewearspace.com/tools/cleaning-estimate-widget/): Lightweight embeddable estimate preview calculator.
 
 ## Finance, Payroll, Tax & Business Valuation Tools
+- [2026 No Tax on Tips & Overtime Calculator (OBBBA)](https://tool.purewearspace.com/tools/no-tax-on-tips-overtime-calculator/): Computes 2026 federal income tax refund savings from FLSA 0.5x overtime premium ($12.5k/$25k cap) and qualified tips ($25k cap) deductions with 2026 IRS progressive brackets, $150k/$300k MAGI phase-out, and FICA payroll tax reminder.
 - [Dry Cleaner Valuation Calculator](https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/): SDE and EBITDA dry-cleaning plant and drop-store valuation range estimator with environmental (PERC vs hydrocarbon/wet-cleaning) risk adjustment and lease remaining-term factor.
 - [Cleaning Business Profit Margin & Payroll Ratio Calculator](https://tool.purewearspace.com/tools/profit-margin-calculator/): Models payroll percentage of revenue, COGS, overhead, and net operating margin against janitorial industry benchmarks.
 - [Cleaning Business Expense Tracker & Schedule C Ledger](https://tool.purewearspace.com/tools/expense-tracker/): IRS Schedule C expense category ledger with live P&L summary and CSV export.

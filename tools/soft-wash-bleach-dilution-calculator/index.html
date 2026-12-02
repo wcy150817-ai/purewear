@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Bleach Dilution Calculator for Pressure Washing &amp; Soft Wash | PureWear</title>
+    <meta name="description" content="Free bleach dilution calculator for pressure washing &amp; soft wash mixing. Calculate exact 12.5% SH gallons, water, surfactant fl oz, downstream injector draw % &amp; job cost.">
+    <link rel="canonical" href="https://tool.purewearspace.com/tools/soft-wash-bleach-dilution-calculator/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bleach Dilution Calculator for Pressure Washing &amp; Soft Wash | PureWear">
+    <meta property="og:description" content="Calculate exact sodium hypochlorite (SH) batch mixes, downstream injector wall strength, surfactant ounces, and job-site chemical costs for house &amp; roof washing.">
+    <meta property="og:url" content="https://tool.purewearspace.com/tools/soft-wash-bleach-dilution-calculator/">
+    <meta property="og:type" content="article">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Bleach Dilution Calculator for Pressure Washing & Soft Wash Mixes (SH %)",
+      "description": "Free bleach dilution calculator for pressure washing and soft washing. Compute exact 12.5% or 10% sodium hypochlorite (SH) gallons, water, surfactant, downstream injector draw strength, and batch cost.",
+      "dateModified": "2026-12-02",
+      "mainEntityOfPage": "https://tool.purewearspace.com/tools/soft-wash-bleach-dilution-calculator/",
+      "author": {
+        "@type": "Organization",
+        "name": "PureWear Space"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PureWear Space"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Pressure Washing & Soft Wash Bleach Dilution Calculator",
+      "url": "https://tool.purewearspace.com/tools/soft-wash-bleach-dilution-calculator/",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Interactive sodium hypochlorite (SH) soft-wash batch mix, downstream injector ratio, and surfactant dosage calculator for exterior cleaning contractors."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What bleach percentage should I use for a house wash on vinyl siding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most exterior cleaning contractors target 1.0% to 1.5% sodium hypochlorite (SH) on the wall for standard vinyl siding algae and mildew. Heavy green organic buildup or shaded north-facing siding may require up to 2.0%, always preceded and followed by thorough plant watering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the formula for a soft wash bleach batch mix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply your total batch tank size in gallons by your target SH percentage, then divide by your raw bleach strength: SH Gallons = (Tank Gallons × Target %) ÷ Raw SH %. Subtract SH gallons from total tank size to get the fresh water volume."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How strong is 12.5% bleach through a 10:1 downstream injector?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 10:1 downstream injector pulls 1 part chemical for every 10 parts water (11 total parts). Drawing straight 12.5% sodium hypochlorite yields 12.5 ÷ 11 = 1.14% SH hitting the siding, which sits right in the ideal house-wash zone without batch pre-mixing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much surfactant should I add per gallon of soft wash mix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard bleach-stable exterior surfactants are dosed at 0.5 to 1.0 fl oz per gallon of finished mix for siding house washes and 1.0 to 2.0 fl oz per gallon for pitched roofs to reduce runoff and increase dwell time. Never use ammonia-based dish soaps with bleach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What SH strength is safe for asphalt shingle roof washing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ARMA (Asphalt Roofing Manufacturers Association) guidelines and soft-wash contractors typically use 3.0% to 4.5% SH on asphalt shingles for Gloeocapsa magma black streaks, stepping up to 5.0%–5.5% only for heavy lichen or tile roofs with strict downspout diversion and plant neutralization."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I pour water or sodium hypochlorite into the tank first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Always fill your batch tank with water first, then carefully add sodium hypochlorite and bleach-stable surfactant last. Adding bleach to water prevents concentrated splashback and excessive foaming."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+      .sw-mode-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 14px; }
+      .sw-mode-btn { padding: 8px 6px; border-radius: 10px; border: 1px solid #d1d5db; background: #f8fafc; font-size: 12px; font-weight: 700; color: #334155; cursor: pointer; transition: all 0.15s; text-align: center; }
+      .sw-mode-btn.active { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+      .sw-presets { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+      .sw-preset-chip { padding: 5px 9px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; font-size: 11px; font-weight: 600; color: #1e293b; cursor: pointer; }
+      .sw-preset-chip.active { background: #eff6ff; border-color: #2563eb; color: #1d4ed8; }
+      .sw-bar-wrap { height: 12px; border-radius: 999px; overflow: hidden; background: #e2e8f0; display: flex; margin: 10px 0 6px; }
+      .sw-bar-sh { background: #f59e0b; height: 100%; transition: width 0.2s; }
+      .sw-bar-water { background: #2563eb; height: 100%; flex: 1; }
+      .sw-result-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+      .sw-kpi { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px; }
+      .sw-kpi-label { font-size: 11px; color: #64748b; font-weight: 600; }
+      .sw-kpi-val { font-size: 18px; font-weight: 800; color: #0f172a; margin-top: 2px; }
+      .sw-kpi-sub { font-size: 11px; color: #475569; }
+      .sw-risk-pill { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; margin-top: 8px; }
+      .sw-risk-low { background: #dcfce7; color: #166534; }
+      .sw-risk-med { background: #fef3c7; color: #92400e; }
+      .sw-risk-high { background: #fee2e2; color: #991b1b; }
+      .sw-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+      .sw-action-btn { padding: 9px 10px; border-radius: 10px; border: 1px solid #cbd5e1; background: #fff; font-size: 12px; font-weight: 700; color: #0f172a; cursor: pointer; }
+      .sw-action-btn.primary { background: #0f172a; color: #fff; border-color: #0f172a; }
+      .pw-contextual-cta { margin-top: 14px; padding: 12px; border-radius: 12px; background: #f8fafc; border: 1px solid #dbeafe; }
+      .pw-contextual-cta-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; color: #1e293b; margin-bottom: 8px; }
+      .pw-contextual-cta-btn { display: block; width: 100%; text-align: center; padding: 10px 12px; border-radius: 10px; background: #1d4ed8; color: #fff !important; font-size: 12px; font-weight: 700; text-decoration: none; }
+      @media print {
+        .navbar, .footer, .omni-toc-bar, .omni-breadcrumb, .omni-feedback-box, .top-notice-bar, .pw-contextual-cta { display: none !important; }
+        .omni-layout-grid { display: block !important; max-width: 100% !important; padding: 0 !important; }
+        .omni-calculator-sticky { position: static !important; }
+      }
+    </style>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJZ22HRWNJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NJZ22HRWNJ');
+      document.addEventListener('click', function(e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        if (href.indexOf('bbux.me') !== -1) {
+          gtag('event', 'affiliate_click', {
+            link_url: href,
+            link_text: (a.textContent || '').trim().slice(0, 80),
+            page_path: window.location.pathname
+          });
+        }
+      });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+
+    <div class="top-notice-bar">
+        <span>📊 Free 2026 Commercial Cleaning Calculators &amp; Open ISSA/OSHA Datasets:</span>
+        <a href="/tools/" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Browse All 34 Free Tools &rarr;</a>
+    </div>
+
+    <nav class="navbar">
+        <a href="../../index.html" class="brand">Pure<span>Wear</span> <span style="font-weight: 400; color: var(--text-muted); font-size: 14px; margin-left: 2px;">Calculators</span></a>
+        <div class="nav-menu">
+            <a href="../../index.html" class="nav-link">Home</a>
+            <a href="../index.html" class="nav-link active">All Calculators</a>
+            <a href="../../resources.html" class="nav-link">Resources</a>
+            <a href="/tools/" class="nav-shop-btn">🧰 All 34 Tools</a>
+        </div>
+    </nav>
+
+    <div class="omni-layout-grid">
+        <!-- Left Article -->
+        <article class="omni-article">
+            <nav class="omni-breadcrumb">
+                <a href="../../index.html">Home</a>
+                <span class="sep">/</span>
+                <a href="../index.html">All Calculators</a>
+                <span class="sep">/</span>
+                <span>Pressure Washing &amp; Soft Wash Bleach Dilution Calculator</span>
+            </nav>
+
+            <h1>Bleach Dilution Calculator for Pressure Washing &amp; Soft Wash Mixes (SH %)</h1>
+
+            <div class="omni-author-bar">
+                <span class="author-badge">EXTERIOR &amp; SOFT WASH</span>
+                <span>By PureWear Operations Engineering Desk</span>
+                <span class="sep">•</span>
+                <span style="color: #10B981; font-weight: 700;">● Updated December 2026</span>
+            </div>
+
+            <nav class="omni-toc-bar">
+                <span class="omni-toc-label">Jump to:</span>
+                <a href="#formula" class="omni-toc-pill">Batch Formula</a>
+                <a href="#surface-chart" class="omni-toc-pill">Surface SH Chart</a>
+                <a href="#downstream" class="omni-toc-pill">Downstream Injector Math</a>
+                <a href="#safety" class="omni-toc-pill">Plant &amp; OSHA Safety</a>
+                <a href="#faq" class="omni-toc-pill">FAQ</a>
+            </nav>
+
+            <p>
+                Mixing <strong>sodium hypochlorite (SH)</strong> for pressure washing and soft washing is not the same as mixing indoor spray bottles. Exterior contractors work with 12.5% bulk commercial pool shock or 10% liquid chlorine across 5-gallon draw buckets, 50-gallon batch tanks, and 10:1 downstream injectors. Guessing ratios burns landscaping, wastes costly SH, or leaves black algae streaks on roofs.
+            </p>
+            <p>
+                Use this free <strong>bleach dilution calculator for pressure washing</strong> to compute exact SH gallons, fresh water volume, bleach-stable surfactant ounces, effective downstream wall strength, and batch chemical cost—then copy or print the field mix sheet for your crew.
+            </p>
+
+            <h2 id="formula">Soft Wash Batch Mix Formula (12.5%, 10% &amp; 6% SH)</h2>
+            <div class="omni-math-block">
+                <div class="omni-math-header"><span>📐 SODIUM HYPOCHLORITE BATCH MIX EQUATIONS</span></div>
+                <div class="omni-math-equation">
+                    SH Needed (gal) = (Tank Size × Target SH %) ÷ Raw SH %<br>
+                    Fresh Water (gal) = Tank Size − SH Needed<br>
+                    Downstream Wall SH % = Tank SH % ÷ (Injector Ratio + 1)<br>
+                    Surfactant (fl oz) = Tank Size (gal) × Dosage (oz/gal)
+                </div>
+            </div>
+            <p>
+                <strong>Worked Example (50-Gallon Roof Wash Tank at 4.0% using 12.5% SH):</strong> Multiply <code>50 × 4.0 = 200</code>, divide by <code>12.5</code> = <strong>16.0 gallons of 12.5% SH</strong> plus <strong>34.0 gallons of water</strong>. At 1.5 fl oz/gal surfactant, add <strong>75 fl oz</strong> of bleach-stable roof surfactant. Always fill the tank with water first before adding SH and surfactant.
+            </p>
+
+            <h2 id="surface-chart">Target SH Strength by Exterior Surface (2026 Field Benchmarks)</h2>
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Exterior Surface</th>
+                            <th>Target SH %</th>
+                            <th>Surfactant (oz/gal)</th>
+                            <th>Plant &amp; Dwell Protocol</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Wood Fence / Deck Brightening</strong></td>
+                            <td>0.8% – 1.2%</td>
+                            <td>0.5 oz/gal</td>
+                            <td>Pre-wet wood; brief 5–8 min dwell; follow with oxalic acid neutralizer</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Vinyl &amp; Painted Siding (House Wash)</strong></td>
+                            <td>1.0% – 1.5%</td>
+                            <td>0.5 – 1.0 oz/gal</td>
+                            <td>Pre-wet plants; 5–10 min dwell; rinse top-down thoroughly</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stucco, Brick &amp; Heavy Mildew</strong></td>
+                            <td>2.0% – 3.0%</td>
+                            <td>1.0 oz/gal</td>
+                            <td>Pre-wet &amp; post-rinse foliage; avoid drying in direct hot sun</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Concrete Driveways (Pre/Post-Treat)</strong></td>
+                            <td>2.5% – 3.5%</td>
+                            <td>0.5 oz/gal</td>
+                            <td>Apply after surface cleaner pass to erase tiger-striping &amp; spores</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Asphalt Shingle Roof (Black Streaks)</strong></td>
+                            <td>3.5% – 4.5%</td>
+                            <td>1.5 – 2.0 oz/gal</td>
+                            <td>Bag/divert downspouts; heavy plant watering + sodium thiosulfate</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Concrete / Clay Tile Roof (Heavy Moss)</strong></td>
+                            <td>5.0% – 6.0%</td>
+                            <td>1.5 – 2.0 oz/gal</td>
+                            <td>Maximum runoff control; dedicated ground tech watering plants</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="downstream">Downstream Injector Math: Why 10:1 Does Not Equal 10%</h2>
+            <p>
+                A downstream chemical injector draws soap and SH <em>after</em> the pressure washer pump using the Venturi effect. Because a <strong>10:1 injector</strong> pulls 1 part chemical for every 10 parts water (11 total parts), pulling straight 12.5% SH yields <code>12.5 ÷ 11 = 1.14%</code> on the wall—ideal for vinyl siding house washes without batch mixing. A <strong>15:1 injector</strong> yields <code>12.5 ÷ 16 = 0.78%</code>, and a <strong>20:1 injector</strong> yields only <code>0.60%</code>. Always bucket-test your actual draw ratio because hose length (150–250 ft) reduces vacuum draw.
+            </p>
+
+            <h2 id="safety">Plant Protection &amp; OSHA Chemical Safety Checklist</h2>
+            <ul>
+                <li><strong>Water First, SH Second:</strong> Never pour water into concentrated bleach in a closed tank. Fill fresh water first, add SH slowly, and add surfactant last.</li>
+                <li><strong>Never Mix Acids or Ammonia with SH:</strong> Avoid household dish soaps containing ammonia or acidic rust removers—mixing with sodium hypochlorite releases toxic chlorine/chloramine gas. Verify pairs in our <a href="/tools/chemical-safety-checker/">Chemical Safety Checker</a>.</li>
+                <li><strong>PPE &amp; Bulk Supplies:</strong> Stock chemical-resistant nitrile gloves, splash goggles, and transfer pumps from a US wholesale supplier like <a href="https://bbux.me/D9xCZh2dE" target="_blank" rel="sponsored noopener noreferrer">Warehouse 115 Janitorial &amp; PPE Supplies</a>.</li>
+                <li><strong>Degradation Note:</strong> Unstabilized 12.5% SH loses strength in summer heat (often dropping to 9–10% after 30 days in a warm trailer). Adjust your Raw SH % input downward for older bleach.</li>
+            </ul>
+
+            <h2 id="faq">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details open>
+                    <summary>What bleach percentage should I use for a house wash on vinyl siding?</summary>
+                    <p>Target 1.0% to 1.5% SH on the siding. Drawing straight 12.5% SH through a 10:1 downstream injector naturally delivers 1.14% SH.</p>
+                </details>
+                <details>
+                    <summary>How many gallons of 12.5% SH do I need for a 50-gallon 4% roof mix?</summary>
+                    <p>Use 16.0 gallons of 12.5% SH and 34.0 gallons of fresh water (50 × 4 ÷ 12.5 = 16 gal SH), plus 50–75 fl oz of bleach-stable roof surfactant.</p>
+                </details>
+                <details>
+                    <summary>Can I use a downstream injector to wash an asphalt roof?</summary>
+                    <p>No. Even a strong 10:1 downstream injector maxes out around 1.14% SH with 12.5% bleach. Roof washing requires 3.5%–5.0% SH delivered via a dedicated 12V, air-diaphragm, or gas soft-wash pump (or an X-Jet external proportioner).</p>
+                </details>
+                <details>
+                    <summary>Why is my soft wash mix weaker than expected in July/August?</summary>
+                    <p>Sodium hypochlorite thermally degrades over time and in UV sunlight. A 12.5% drum stored at 95°F for a month can drop to 9%–10% active SH. Enter your estimated actual SH % in the calculator to avoid under-mixing.</p>
+                </details>
+            </div>
+
+            <section style="margin-top: 28px; padding: 18px; border-radius: 14px; background: #f8fafc; border: 1px solid #e2e8f0;">
+                <h3 style="margin-top: 0; font-size: 16px;">Related Exterior &amp; Cleaning Calculators</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px;">
+                    <a href="/tools/cleaning-quote-calculator/" class="omni-toc-pill">Cleaning Quote Calculator</a>
+                    <a href="/tools/hocl-bleach-dilution-calculator/" class="omni-toc-pill">HOCl &amp; Bleach PPM Calculator</a>
+                    <a href="/tools/dilution-calculator/" class="omni-toc-pill">1:X Chemical Dilution Ratio</a>
+                    <a href="/tools/chemical-safety-checker/" class="omni-toc-pill">Chemical Safety Checker</a>
+                    <a href="/tools/no-tax-on-tips-overtime-calculator/" class="omni-toc-pill">2026 Tips &amp; Overtime Tax Calculator</a>
+                </div>
+            </section>
+        </article>
+
+        <!-- Right Sticky Interactive Calculator -->
+        <aside class="omni-calculator-sticky">
+            <div class="omni-calculator-widget" id="softwash-widget">
+                <div class="widget-header">
+                    <h2>Soft Wash SH Mix Calculator</h2>
+                    <span class="widget-badge">BATCH + DOWNSTREAM</span>
+                </div>
+
+                <div class="widget-body">
+                    <!-- Mode Tabs -->
+                    <div class="sw-mode-tabs" role="tablist">
+                        <button type="button" class="sw-mode-btn active" data-mode="batch">Batch Tank</button>
+                        <button type="button" class="sw-mode-btn" data-mode="downstream">Downstream</button>
+                        <button type="button" class="sw-mode-btn" data-mode="proportioner">Proportioner</button>
+                    </div>
+
+                    <!-- Quick Surface Presets -->
+                    <div class="sw-presets" id="sw-presets">
+                        <button type="button" class="sw-preset-chip active" data-target="1.5" data-surf="0.75" data-name="Vinyl House Wash">House 1.5%</button>
+                        <button type="button" class="sw-preset-chip" data-target="2.5" data-surf="1.0" data-name="Stucco / Brick">Stucco 2.5%</button>
+                        <button type="button" class="sw-preset-chip" data-target="3.0" data-surf="0.5" data-name="Concrete Post-Treat">Concrete 3%</button>
+                        <button type="button" class="sw-preset-chip" data-target="4.5" data-surf="1.5" data-name="Asphalt Roof Wash">Roof 4.5%</button>
+                        <button type="button" class="sw-preset-chip" data-target="5.5" data-surf="2.0" data-name="Tile / Heavy Moss">Heavy 5.5%</button>
+                    </div>
+
+                    <!-- Inputs -->
+                    <div class="omni-input-row">
+                        <label for="rawShPct">Raw SH (Bleach) Strength</label>
+                        <select id="rawShPct" class="omni-select">
+                            <option value="12.5" selected>12.5% Commercial Pool Shock</option>
+                            <option value="10">10.0% Liquid Pool Chlorine</option>
+                            <option value="8.25">8.25% Concentrated Bleach</option>
+                            <option value="7.5">7.5% Household Clorox</option>
+                            <option value="6">6.0% Standard Bleach</option>
+                        </select>
+                    </div>
+
+                    <div class="omni-input-row" id="row-tank-gal">
+                        <label for="tankGal">Total Batch Tank Size</label>
+                        <div class="omni-input-unit">
+                            <input type="number" id="tankGal" value="25" min="1" max="500" step="1">
+                            <span>gal</span>
+                        </div>
+                    </div>
+
+                    <div class="omni-input-row" id="row-target-pct">
+                        <label for="targetShPct">Target Mix Strength (%)</label>
+                        <div class="omni-input-unit">
+                            <input type="number" id="targetShPct" value="1.5" min="0.2" max="10" step="0.1">
+                            <span>% SH</span>
+                        </div>
+                    </div>
+
+                    <div class="omni-input-row" id="row-injector" style="display:none;">
+                        <label for="injectorRatio">Downstream Draw Ratio (Water:Chem)</label>
+                        <select id="injectorRatio" class="omni-select">
+                            <option value="5">5:1 High-Draw / X-Jet (16.7%)</option>
+                            <option value="8">8:1 Strong Injector (11.1%)</option>
+                            <option value="10" selected>10:1 Standard Downstream (9.1%)</option>
+                            <option value="15">15:1 Light Downstream (6.25%)</option>
+                            <option value="20">20:1 Built-in Washer Injector (4.8%)</option>
+                        </select>
+                    </div>
+
+                    <div class="omni-input-row" id="row-bucket-pct" style="display:none;">
+                        <label for="bucketShPct">Draw Bucket SH Strength (%)</label>
+                        <div class="omni-input-unit">
+                            <input type="number" id="bucketShPct" value="12.5" min="1" max="12.5" step="0.5">
+                            <span>% SH</span>
+                        </div>
+                    </div>
+
+                    <div class="omni-input-row" id="row-surfactant">
+                        <label for="surfOzPerGal">Surfactant Dosage</label>
+                        <div class="omni-input-unit">
+                            <input type="number" id="surfOzPerGal" value="0.75" min="0" max="4" step="0.25">
+                            <span>oz/gal</span>
+                        </div>
+                    </div>
+
+                    <div class="omni-input-row">
+                        <label for="shCostPerGal">Raw SH Cost ($/gal)</label>
+                        <div class="omni-input-unit">
+                            <input type="number" id="shCostPerGal" value="4.25" min="0" max="30" step="0.25">
+                            <span>$/gal</span>
+                        </div>
+                    </div>
+
+                    <!-- Results -->
+                    <div id="sw-results" style="margin-top: 14px; border-top: 1px solid #e2e8f0; padding-top: 12px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; font-size:12px; font-weight:700; color:#334155;">
+                            <span id="sw-mode-headline">Exact Batch Tank Recipe</span>
+                            <span id="sw-ppm-badge" style="font-family:monospace; color:#1d4ed8;">15,000 PPM</span>
+                        </div>
+
+                        <div class="sw-bar-wrap" aria-label="Bleach to water ratio bar">
+                            <div class="sw-bar-sh" id="sw-bar-sh" style="width:12%;"></div>
+                            <div class="sw-bar-water"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; font-size:11px; color:#64748b;">
+                            <span id="sw-bar-sh-lbl">Bleach: 12%</span>
+                            <span id="sw-bar-water-lbl">Water: 88%</span>
+                        </div>
+
+                        <div class="sw-result-grid">
+                            <div class="sw-kpi">
+                                <div class="sw-kpi-label" id="kpi1-label">12.5% SH Needed</div>
+                                <div class="sw-kpi-val" id="kpi1-val">3.00 gal</div>
+                                <div class="sw-kpi-sub" id="kpi1-sub">384 fl oz</div>
+                            </div>
+                            <div class="sw-kpi">
+                                <div class="sw-kpi-label" id="kpi2-label">Fresh Water</div>
+                                <div class="sw-kpi-val" id="kpi2-val">22.00 gal</div>
+                                <div class="sw-kpi-sub" id="kpi2-sub">Add water FIRST</div>
+                            </div>
+                            <div class="sw-kpi">
+                                <div class="sw-kpi-label" id="kpi3-label">Surfactant</div>
+                                <div class="sw-kpi-val" id="kpi3-val">18.8 fl oz</div>
+                                <div class="sw-kpi-sub" id="kpi3-sub">Bleach-stable soap</div>
+                            </div>
+                            <div class="sw-kpi">
+                                <div class="sw-kpi-label" id="kpi4-label">Est. SH Cost</div>
+                                <div class="sw-kpi-val" id="kpi4-val">$12.75</div>
+                                <div class="sw-kpi-sub" id="kpi4-sub">$0.51 / mixed gal</div>
+                            </div>
+                        </div>
+
+                        <div id="sw-risk-pill" class="sw-risk-pill sw-risk-low">
+                            🌱 Plant Risk: Moderate — Pre-wet &amp; post-rinse shrubs thoroughly
+                        </div>
+
+                        <div class="sw-actions">
+                            <button type="button" class="sw-action-btn primary" id="sw-copy-btn">📋 Copy Mix Sheet</button>
+                            <button type="button" class="sw-action-btn" onclick="window.print()">🖨️ Print Field Card</button>
+                        </div>
+                    </div>
+
+                    <!-- Contextual Primary CTA (US High-Commission Housecall Pro) -->
+                    <div class="pw-contextual-cta">
+                        <div class="pw-contextual-cta-head">
+                            <span>Quoting a soft wash or roof job?</span>
+                            <span style="font-size:10px; color:#64748b; font-weight:500;">Partner</span>
+                        </div>
+                        <a href="https://bbux.me/o9xAj2b5" target="_blank" rel="sponsored noopener noreferrer" class="pw-contextual-cta-btn">
+                            Send estimates, schedule crews &amp; get paid faster in Housecall Pro &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="../../index.html" class="brand">Pure<span>Wear</span> Calculators</a>
+                <p>Precision utility tools for independent cleaners, pressure-wash contractors, and commercial maintenance crews.</p>
+            </div>
+            <div class="footer-links">
+                <a href="../../index.html">Home</a>
+                <a href="../index.html">All Calculators</a>
+                <a href="../../resources.html">Resources</a>
+                <a href="../../about.html">About</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+      var mode = 'batch';
+      var activeSurface = 'Vinyl House Wash';
+
+      var rawEl = document.getElementById('rawShPct');
+      var tankEl = document.getElementById('tankGal');
+      var targetEl = document.getElementById('targetShPct');
+      var injEl = document.getElementById('injectorRatio');
+      var bucketEl = document.getElementById('bucketShPct');
+      var surfEl = document.getElementById('surfOzPerGal');
+      var costEl = document.getElementById('shCostPerGal');
+
+      var rowTank = document.getElementById('row-tank-gal');
+      var rowTarget = document.getElementById('row-target-pct');
+      var rowInj = document.getElementById('row-injector');
+      var rowBucket = document.getElementById('row-bucket-pct');
+      var rowSurf = document.getElementById('row-surfactant');
+
+      var lastSummary = '';
+
+      function setMode(nextMode) {
+        mode = nextMode;
+        document.querySelectorAll('.sw-mode-btn').forEach(function (b) {
+          b.classList.toggle('active', b.dataset.mode === mode);
+        });
+        rowTank.style.display = mode === 'batch' ? '' : 'none';
+        rowTarget.style.display = mode !== 'downstream' ? '' : 'none';
+        rowInj.style.display = mode === 'downstream' ? '' : 'none';
+        rowBucket.style.display = mode === 'downstream' ? '' : 'none';
+        rowSurf.style.display = mode === 'batch' ? '' : 'none';
+        recalc();
+      }
+
+      function setRisk(effectivePct) {
+        var pill = document.getElementById('sw-risk-pill');
+        if (effectivePct <= 1.6) {
+          pill.className = 'sw-risk-pill sw-risk-low';
+          pill.textContent = '🌱 Plant Risk: Standard House Wash (' + effectivePct.toFixed(2) + '%) — Pre-wet & post-rinse foliage';
+        } else if (effectivePct <= 3.2) {
+          pill.className = 'sw-risk-pill sw-risk-med';
+          pill.textContent = '⚠️ Plant Risk: Elevated (' + effectivePct.toFixed(2) + '%) — Heavy watering before, during & after';
+        } else {
+          pill.className = 'sw-risk-pill sw-risk-high';
+          pill.textContent = '🚨 Plant Risk: HIGH Roof Strength (' + effectivePct.toFixed(2) + '%) — Bag downspouts & neutralize plants';
+        }
+      }
+
+      function recalc() {
+        var raw = parseFloat(rawEl.value) || 12.5;
+        var tank = Math.max(0.5, parseFloat(tankEl.value) || 25);
+        var target = Math.min(raw, Math.max(0.1, parseFloat(targetEl.value) || 1.5));
+        var surfRate = Math.max(0, parseFloat(surfEl.value) || 0);
+        var costPerGal = Math.max(0, parseFloat(costEl.value) || 0);
+
+        if (mode === 'batch') {
+          var shGal = (tank * target) / raw;
+          var waterGal = Math.max(0, tank - shGal);
+          var surfOz = tank * surfRate;
+          var batchCost = shGal * costPerGal;
+          var shPctOfTank = (shGal / tank) * 100;
+
+          document.getElementById('sw-mode-headline').textContent = 'Batch Tank Mix (' + tank + ' gal @ ' + target.toFixed(1) + '% SH)';
+          document.getElementById('sw-ppm-badge').textContent = Math.round(target * 10000).toLocaleString() + ' PPM';
+          document.getElementById('sw-bar-sh').style.width = Math.min(100, shPctOfTank).toFixed(1) + '%';
+          document.getElementById('sw-bar-sh-lbl').textContent = 'SH: ' + shPctOfTank.toFixed(1) + '%';
+          document.getElementById('sw-bar-water-lbl').textContent = 'Water: ' + (100 - shPctOfTank).toFixed(1) + '%';
+
+          document.getElementById('kpi1-label').textContent = raw + '% SH Needed';
+          document.getElementById('kpi1-val').textContent = shGal.toFixed(2) + ' gal';
+          document.getElementById('kpi1-sub').textContent = Math.round(shGal * 128) + ' fl oz';
+
+          document.getElementById('kpi2-label').textContent = 'Fresh Water';
+          document.getElementById('kpi2-val').textContent = waterGal.toFixed(2) + ' gal';
+          document.getElementById('kpi2-sub').textContent = 'Fill water FIRST';
+
+          document.getElementById('kpi3-label').textContent = 'Surfactant';
+          document.getElementById('kpi3-val').textContent = surfOz.toFixed(1) + ' fl oz';
+          document.getElementById('kpi3-sub').textContent = surfRate + ' oz / mixed gal';
+
+          document.getElementById('kpi4-label').textContent = 'Est. SH Cost';
+          document.getElementById('kpi4-val').textContent = '$' + batchCost.toFixed(2);
+          document.getElementById('kpi4-sub').textContent = '$' + (batchCost / tank).toFixed(2) + ' / mixed gal';
+
+          setRisk(target);
+          lastSummary = [
+            'PureWear Soft Wash Batch Mix (' + activeSurface + ')',
+            'Tank Size: ' + tank + ' gal | Target: ' + target.toFixed(1) + '% SH (' + Math.round(target * 10000).toLocaleString() + ' PPM)',
+            'Raw SH (' + raw + '%): ' + shGal.toFixed(2) + ' gal (' + Math.round(shGal * 128) + ' fl oz)',
+            'Fresh Water: ' + waterGal.toFixed(2) + ' gal (add water FIRST)',
+            'Surfactant: ' + surfOz.toFixed(1) + ' fl oz',
+            'Est. SH Cost: $' + batchCost.toFixed(2)
+          ].join('\n');
+        } else if (mode === 'downstream') {
+          var ratio = parseFloat(injEl.value) || 10;
+          var bucketSh = Math.min(raw, Math.max(0.5, parseFloat(bucketEl.value) || raw));
+          var wallPct = bucketSh / (ratio + 1);
+          var drawPct = (1 / (ratio + 1)) * 100;
+          var shPer10GalSpray = 10 / (ratio + 1);
+          var costPer10GalSpray = shPer10GalSpray * (bucketSh / raw) * costPerGal;
+
+          document.getElementById('sw-mode-headline').textContent = 'Downstream Strength (' + ratio + ':1 Injector)';
+          document.getElementById('sw-ppm-badge').textContent = Math.round(wallPct * 10000).toLocaleString() + ' PPM';
+          document.getElementById('sw-bar-sh').style.width = Math.min(100, drawPct).toFixed(1) + '%';
+          document.getElementById('sw-bar-sh-lbl').textContent = 'Chem Draw: ' + drawPct.toFixed(1) + '%';
+          document.getElementById('sw-bar-water-lbl').textContent = 'Washer Water: ' + (100 - drawPct).toFixed(1) + '%';
+
+          document.getElementById('kpi1-label').textContent = 'Strength on Wall';
+          document.getElementById('kpi1-val').textContent = wallPct.toFixed(2) + '% SH';
+          document.getElementById('kpi1-sub').textContent = wallPct >= 0.9 && wallPct <= 1.8 ? 'Ideal house-wash zone' : wallPct < 0.9 ? 'Light wash (pre-diluted)' : 'Strong masonry/stucco';
+
+          document.getElementById('kpi2-label').textContent = 'Total Ratio Parts';
+          document.getElementById('kpi2-val').textContent = '1 : ' + ratio;
+          document.getElementById('kpi2-sub').textContent = (ratio + 1) + ' total parts sprayed';
+
+          document.getElementById('kpi3-label').textContent = 'Bucket Draw / 10 gal';
+          document.getElementById('kpi3-val').textContent = shPer10GalSpray.toFixed(2) + ' gal';
+          document.getElementById('kpi3-sub').textContent = 'From ' + bucketSh.toFixed(1) + '% draw bucket';
+
+          document.getElementById('kpi4-label').textContent = 'Cost / 10 gal Spray';
+          document.getElementById('kpi4-val').textContent = '$' + costPer10GalSpray.toFixed(2);
+          document.getElementById('kpi4-sub').textContent = 'Based on $' + costPerGal.toFixed(2) + '/gal SH';
+
+          setRisk(wallPct);
+          lastSummary = [
+            'PureWear Downstream Injector Output (' + ratio + ':1)',
+            'Bucket SH: ' + bucketSh.toFixed(1) + '% -> Wall Strength: ' + wallPct.toFixed(2) + '% SH (' + Math.round(wallPct * 10000).toLocaleString() + ' PPM)',
+            'Chemical drawn per 10 gal sprayed: ' + shPer10GalSpray.toFixed(2) + ' gal ($' + costPer10GalSpray.toFixed(2) + ')'
+          ].join('\n');
+        } else {
+          // Proportioner Metering Valve Settings (Water Valve = 10 reference or balanced 0-10 scale)
+          var shFraction = target / raw;
+          var waterFraction = Math.max(0.001, 1 - shFraction);
+          var waterDial = 10;
+          var shDial = (shFraction / waterFraction) * 10;
+          if (shDial > 10) {
+            shDial = 10;
+            waterDial = (waterFraction / shFraction) * 10;
+          }
+          var mixRatioX = waterFraction / shFraction;
+
+          document.getElementById('sw-mode-headline').textContent = 'Proportioner Metering Valve Settings';
+          document.getElementById('sw-ppm-badge').textContent = Math.round(target * 10000).toLocaleString() + ' PPM';
+          document.getElementById('sw-bar-sh').style.width = Math.min(100, shFraction * 100).toFixed(1) + '%';
+          document.getElementById('sw-bar-sh-lbl').textContent = 'SH Flow: ' + (shFraction * 100).toFixed(1) + '%';
+          document.getElementById('sw-bar-water-lbl').textContent = 'Water Flow: ' + (waterFraction * 100).toFixed(1) + '%';
+
+          document.getElementById('kpi1-label').textContent = 'SH Metering Valve';
+          document.getElementById('kpi1-val').textContent = shDial.toFixed(1) + ' / 10';
+          document.getElementById('kpi1-sub').textContent = 'From ' + raw + '% SH tank';
+
+          document.getElementById('kpi2-label').textContent = 'Water Metering Valve';
+          document.getElementById('kpi2-val').textContent = waterDial.toFixed(1) + ' / 10';
+          document.getElementById('kpi2-sub').textContent = 'Fresh water supply';
+
+          document.getElementById('kpi3-label').textContent = 'Exact Flow Ratio';
+          document.getElementById('kpi3-val').textContent = '1 : ' + mixRatioX.toFixed(1);
+          document.getElementById('kpi3-sub').textContent = 'SH : Water parts';
+
+          document.getElementById('kpi4-label').textContent = 'SH Cost / Mixed Gal';
+          document.getElementById('kpi4-val').textContent = '$' + (shFraction * costPerGal).toFixed(2);
+          document.getElementById('kpi4-sub').textContent = 'Target ' + target.toFixed(1) + '% at gun';
+
+          setRisk(target);
+          lastSummary = [
+            'PureWear Proportioner Valve Settings (' + activeSurface + ')',
+            'Raw SH: ' + raw + '% -> Target: ' + target.toFixed(1) + '% SH',
+            'SH Dial: ' + shDial.toFixed(1) + '/10 | Water Dial: ' + waterDial.toFixed(1) + '/10 (1:' + mixRatioX.toFixed(1) + ')'
+          ].join('\n');
+        }
+      }
+
+      document.querySelectorAll('.sw-mode-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () { setMode(btn.dataset.mode); });
+      });
+
+      document.querySelectorAll('.sw-preset-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          document.querySelectorAll('.sw-preset-chip').forEach(function (c) { c.classList.remove('active'); });
+          chip.classList.add('active');
+          activeSurface = chip.dataset.name;
+          targetEl.value = chip.dataset.target;
+          surfEl.value = chip.dataset.surf;
+          if (mode === 'downstream') setMode('batch');
+          else recalc();
+        });
+      });
+
+      [rawEl, tankEl, targetEl, injEl, bucketEl, surfEl, costEl].forEach(function (el) {
+        el.addEventListener('input', recalc);
+        el.addEventListener('change', recalc);
+      });
+
+      document.getElementById('sw-copy-btn').addEventListener('click', function () {
+        var btn = this;
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(lastSummary).then(function () {
+            btn.textContent = '✅ Copied Mix Sheet!';
+            setTimeout(function () { btn.textContent = '📋 Copy Mix Sheet'; }, 1800);
+          });
+        }
+      });
+
+      recalc();
+    })();
+    </script>
+</body>
+</html>

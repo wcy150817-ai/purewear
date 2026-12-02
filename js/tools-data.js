@@ -1,6 +1,26 @@
-// js/tools-data.js - Complete 32 Cleaning Business Calculators & Utilities
+// js/tools-data.js - Complete 34 Cleaning Business Calculators & Utilities
 
 const TOOLS_DATA = [
+    {
+        id: "soft-wash-bleach-dilution-calculator",
+        title: "Bleach Dilution Calculator for Pressure Washing & Soft Wash",
+        icon: "💦",
+        desc: "Calculate exact 12.5% SH gallons, water, surfactant fl oz, downstream injector wall strength & batch chemical cost for house and roof washing.",
+        category: "safety",
+        tag: "New",
+        featured: true,
+        url: "/tools/soft-wash-bleach-dilution-calculator/"
+    },
+    {
+        id: "no-tax-on-tips-overtime-calculator",
+        title: "2026 No Tax on Tips & Overtime Calculator (OBBBA)",
+        icon: "🧾",
+        desc: "Estimate 2026 federal tax refund savings from No Tax on Overtime (0.5x FLSA premium) and No Tax on Tips ($25k cap) with progressive IRS brackets & MAGI phase-out.",
+        category: "pricing",
+        tag: "New",
+        featured: true,
+        url: "/tools/no-tax-on-tips-overtime-calculator/"
+    },
     {
         id: "house-cleaning-estimate",
         title: "House Cleaning Estimate Calculator",

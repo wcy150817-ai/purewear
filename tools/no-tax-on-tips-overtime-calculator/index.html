@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>No Tax on Tips &amp; Overtime Calculator 2026 (OBBBA Refund Estimator) | PureWear</title>
+    <meta name="description" content="Free 2026 No Tax on Tips &amp; No Tax on Overtime calculator. Compute your exact OBBBA federal tax savings using 0.5x FLSA overtime premium rules, $12.5k/$25k caps, MAGI phase-out &amp; FICA.">
+    <link rel="canonical" href="https://tool.purewearspace.com/tools/no-tax-on-tips-overtime-calculator/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="No Tax on Tips &amp; Overtime Calculator 2026 (OBBBA Refund Estimator) | PureWear">
+    <meta property="og:description" content="Estimate your 2026 federal tax refund boost from the No Tax on Overtime ($12,500/$25,000 cap) and No Tax on Tips ($25,000 cap) deductions with progressive 2026 IRS tax brackets.">
+    <meta property="og:url" content="https://tool.purewearspace.com/tools/no-tax-on-tips-overtime-calculator/">
+    <meta property="og:type" content="article">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "No Tax on Tips & Overtime Calculator (2026): Estimate Your Federal Tax Savings",
+      "description": "Calculate exact 2026 federal income tax savings under the No Tax on Overtime and No Tax on Tips deductions (tax years 2025–2028), including FLSA 0.5x premium math, MAGI phase-outs, and FICA payroll tax rules.",
+      "dateModified": "2026-12-02",
+      "mainEntityOfPage": "https://tool.purewearspace.com/tools/no-tax-on-tips-overtime-calculator/",
+      "author": {
+        "@type": "Organization",
+        "name": "PureWear Space"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PureWear Space"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "2026 No Tax on Tips & Overtime Tax Savings Calculator",
+      "url": "https://tool.purewearspace.com/tools/no-tax-on-tips-overtime-calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Progressive 2026 federal income tax deduction estimator for qualified tipped income and FLSA overtime premium pay."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does No Tax on Overtime deduct my entire time-and-a-half overtime paycheck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Under the FLSA qualified overtime rule, only the extra half-time premium (the 0.5x portion above your regular hourly rate) qualifies for the federal income tax deduction. For example, if your regular wage is $24/hr and overtime is $36/hr, the deductible overtime premium is $12 per overtime hour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the annual deduction caps for No Tax on Overtime and No Tax on Tips?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The No Tax on Overtime deduction is capped at $12,500 per year for Single or Head of Household filers and $25,000 for Married Filing Jointly. The No Tax on Tips deduction is capped at $25,000 per return. Both phase out starting at $150,000 Modified AGI ($300,000 Married Filing Jointly)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Social Security and Medicare (FICA) taxes still apply to tips and overtime?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Both provisions are federal income tax deductions only. Standard 7.65% FICA payroll taxes (6.2% Social Security + 1.45% Medicare) still apply to 100% of your overtime pay and reported tips, and state income tax treatment depends on your state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim both the standard deduction and the tips/overtime deductions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Both the qualified tips deduction and qualified overtime premium deduction are available to both standard-deduction filers and itemizers for tax years 2025 through 2028."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do house cleaners, hotel housekeepers, and maintenance workers qualify for No Tax on Tips?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Voluntary cash, credit-card, and pooled tips earned in occupations that customarily and regularly receive tips (including hospitality, housekeeping/cleaning services, food service, delivery, and personal care) qualify when properly reported on your W-2 or 1099 tax forms."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+      .tx-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 14px; }
+      .tx-tab { padding: 8px 6px; border-radius: 10px; border: 1px solid #d1d5db; background: #f8fafc; font-size: 11px; font-weight: 700; color: #334155; cursor: pointer; text-align: center; }
+      .tx-tab.active { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+      .tx-hero-savings { background: linear-gradient(135deg, #ecfdf5 0%, #eff6ff 100%); border: 1px solid #86efac; border-radius: 12px; padding: 14px; text-align: center; margin-top: 12px; }
+      .tx-hero-lbl { font-size: 11px; font-weight: 700; color: #166534; text-transform: uppercase; letter-spacing: 0.04em; }
+      .tx-hero-val { font-size: 32px; font-weight: 900; color: #059669; line-height: 1.15; margin-top: 4px; }
+      .tx-hero-sub { font-size: 12px; color: #334155; margin-top: 4px; }
+      .tx-kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+      .tx-kpi { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 9px 10px; }
+      .tx-kpi-lbl { font-size: 11px; color: #64748b; font-weight: 600; }
+      .tx-kpi-val { font-size: 16px; font-weight: 800; color: #0f172a; margin-top: 2px; }
+      .tx-kpi-sub { font-size: 10px; color: #475569; }
+      .tx-note-box { margin-top: 10px; padding: 9px 11px; border-radius: 10px; background: #fefce8; border: 1px solid #fde047; font-size: 11px; color: #713f12; line-height: 1.5; }
+      .tx-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+      .tx-btn { padding: 9px 10px; border-radius: 10px; border: 1px solid #cbd5e1; background: #fff; font-size: 12px; font-weight: 700; color: #0f172a; cursor: pointer; }
+      .tx-btn.primary { background: #0f172a; color: #fff; border-color: #0f172a; }
+      .pw-contextual-cta { margin-top: 14px; padding: 12px; border-radius: 12px; background: #f8fafc; border: 1px solid #dbeafe; }
+      .pw-contextual-cta-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; color: #1e293b; margin-bottom: 8px; }
+      .pw-contextual-cta-btn { display: block; width: 100%; text-align: center; padding: 10px 12px; border-radius: 10px; background: #1d4ed8; color: #fff !important; font-size: 12px; font-weight: 700; text-decoration: none; }
+      @media print {
+        .navbar, .footer, .omni-toc-bar, .omni-breadcrumb, .top-notice-bar, .pw-contextual-cta { display: none !important; }
+        .omni-layout-grid { display: block !important; max-width: 100% !important; padding: 0 !important; }
+        .omni-calculator-sticky { position: static !important; }
+      }
+    </style>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJZ22HRWNJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NJZ22HRWNJ');
+      document.addEventListener('click', function(e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        if (href.indexOf('bbux.me') !== -1) {
+          gtag('event', 'affiliate_click', {
+            link_url: href,
+            link_text: (a.textContent || '').trim().slice(0, 80),
+            page_path: window.location.pathname
+          });
+        }
+      });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+
+    <div class="top-notice-bar">
+        <span>📊 Free 2026 Commercial Cleaning Calculators &amp; Open ISSA/OSHA Datasets:</span>
+        <a href="/tools/" style="color: #ffffff !important; font-weight: 700; text-decoration: underline;">Browse All 34 Free Tools &rarr;</a>
+    </div>
+
+    <nav class="navbar">
+        <a href="../../index.html" class="brand">Pure<span>Wear</span> <span style="font-weight: 400; color: var(--text-muted); font-size: 14px; margin-left: 2px;">Calculators</span></a>
+        <div class="nav-menu">
+            <a href="../../index.html" class="nav-link">Home</a>
+            <a href="../index.html" class="nav-link active">All Calculators</a>
+            <a href="../../resources.html" class="nav-link">Resources</a>
+            <a href="/tools/" class="nav-shop-btn">🧰 All 34 Tools</a>
+        </div>
+    </nav>
+
+    <div class="omni-layout-grid">
+        <!-- Left Article -->
+        <article class="omni-article">
+            <nav class="omni-breadcrumb">
+                <a href="../../index.html">Home</a>
+                <span class="sep">/</span>
+                <a href="../index.html">All Calculators</a>
+                <span class="sep">/</span>
+                <span>No Tax on Tips &amp; Overtime Calculator (2026)</span>
+            </nav>
+
+            <h1>No Tax on Tips &amp; Overtime Calculator (2026): Estimate Your Federal Tax Refund</h1>
+
+            <div class="omni-author-bar">
+                <span class="author-badge">2026 TAX SEASON (OBBBA)</span>
+                <span>By PureWear Payroll &amp; Tax Desk</span>
+                <span class="sep">•</span>
+                <span style="color: #10B981; font-weight: 700;">● Updated December 2026</span>
+            </div>
+
+            <nav class="omni-toc-bar">
+                <span class="omni-toc-label">Jump to:</span>
+                <a href="#overtime-rule" class="omni-toc-pill">0.5× Overtime Rule</a>
+                <a href="#tips-rule" class="omni-toc-pill">Tips Cap &amp; Phase-Out</a>
+                <a href="#examples" class="omni-toc-pill">Worked Examples</a>
+                <a href="#fica" class="omni-toc-pill">FICA &amp; State Rules</a>
+                <a href="#faq" class="omni-toc-pill">FAQ</a>
+            </nav>
+
+            <p>
+                Under the federal <strong>No Tax on Overtime</strong> and <strong>No Tax on Tips</strong> deductions enacted for tax years 2025 through 2028 (OBBBA), hourly workers, housekeepers, restaurant staff, healthcare workers, warehouse crews, and tradespeople can deduct qualified overtime premium pay and voluntary tips from federal taxable income—even when taking the standard deduction.
+            </p>
+            <p>
+                Use this free <strong>2026 No Tax on Tips &amp; Overtime Calculator</strong> to see your exact estimated federal income tax savings using progressive 2026 IRS tax brackets, FLSA 0.5× overtime premium math, statutory deduction caps, and MAGI phase-outs.
+            </p>
+
+            <h2 id="overtime-rule">How the "No Tax on Overtime" Deduction Actually Works (0.5× Premium Rule)</h2>
+            <div class="omni-math-block">
+                <div class="omni-math-header"><span>📐 QUALIFIED FLSA OVERTIME DEDUCTION MATH</span></div>
+                <div class="omni-math-equation">
+                    Deductible OT Premium = Regular Hourly Rate × 0.5 × Annual OT Hours<br>
+                    Annual Cap = $12,500 (Single / HOH) · $25,000 (Married Filing Jointly)<br>
+                    MAGI Phase-Out = −$100 per $1,000 over $150,000 Single ($300,000 Joint)
+                </div>
+            </div>
+            <p>
+                The single biggest mistake workers make when estimating their 2026 overtime refund is multiplying their <em>entire</em> 1.5× overtime paycheck by their tax bracket. Under FLSA rules, only the <strong>half-time premium (the extra 0.5×)</strong> required by federal overtime law is deductible.
+            </p>
+            <p>
+                <strong>Example:</strong> Suppose a cleaning team lead earns <strong>$24/hour</strong> regular pay and works <strong>8 overtime hours per week</strong> for 50 weeks (400 overtime hours/year). Their 1.5× overtime rate is $36/hour ($14,400 gross overtime), and the deductible 0.5× premium is <code>$12 × 400 = $4,800</code>. If they sit in the 22% federal marginal bracket, that $4,800 deduction saves <strong>$1,056 in federal income tax</strong>.
+            </p>
+
+            <h2 id="tips-rule">How the "No Tax on Tips" Deduction Works ($25,000 Cap)</h2>
+            <p>
+                Workers in customarily tipped occupations—such as residential cleaners, hotel housekeepers, servers, bartenders, delivery drivers, and salon stylists—can deduct up to <strong>$25,000 per return</strong> in qualified voluntary cash, card, and pooled tips reported on Form W-2 or Form 1099. Mandatory automatic service charges added by an employer do not qualify as voluntary tips.
+            </p>
+
+            <h2 id="examples">2026 Savings Comparison Table (Single Filer, Standard Deduction)</h2>
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Worker Profile</th>
+                            <th>Gross Income (Base + OT + Tips)</th>
+                            <th>Qualified Deduction</th>
+                            <th>Est. 2026 Federal Tax Saved</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Residential Cleaner (Tips + OT)</strong></td>
+                            <td>$48,000 ($4,500 tips + 200 OT hrs @ $20/hr)</td>
+                            <td>$6,500 ($4,500 tips + $2,000 OT prem.)</td>
+                            <td><strong>$780</strong> (12% bracket)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Warehouse / Crew Lead (OT Heavy)</strong></td>
+                            <td>$74,000 (500 OT hrs @ $26/hr base)</td>
+                            <td>$6,500 (OT premium only)</td>
+                            <td><strong>$1,430</strong> (22% bracket)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Full-Time Server / Bartender</strong></td>
+                            <td>$62,000 ($22,000 reported tips)</td>
+                            <td>$22,000 (under $25k cap)</td>
+                            <td><strong>$2,640 – $3,100+</strong> (12%–22%)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nurse / Utility Tech (Max OT Cap)</strong></td>
+                            <td>$125,000 (700 OT hrs @ $45/hr base)</td>
+                            <td>$12,500 (capped at Single max)</td>
+                            <td><strong>$2,850 – $3,000</strong> (22%–24%)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="fica">Important Limits: FICA Payroll Taxes &amp; State Income Taxes</h2>
+            <ul>
+                <li><strong>FICA Still Applies (7.65%):</strong> Neither deduction exempts tips or overtime from Social Security (6.2%) or Medicare (1.45%) taxes. Self-employed 1099 contractors still owe self-employment tax on net tips.</li>
+                <li><strong>State Taxes Vary:</strong> States that do not automatically conform to federal OBBBA deductions (such as California and New York) may still tax 100% of overtime and tips at the state level unless state legislation adopts conformity.</li>
+                <li><strong>Clean Payroll Documentation:</strong> Employers and cleaning business owners must separate regular hours, FLSA overtime premium pay, and reported tips cleanly for W-2 reporting. Tools like <a href="https://bbux.me/o9xAj2b5" target="_blank" rel="sponsored noopener noreferrer">Housecall Pro Payroll &amp; Time Tracking</a> automate employee timecards and digital customer tips.</li>
+            </ul>
+
+            <h2 id="faq">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details open>
+                    <summary>Why is my overtime deduction smaller than my total overtime pay?</summary>
+                    <p>Only the extra 0.5× FLSA overtime premium qualifies—not your regular 1.0× base hourly pay. That equals one-third (33.3%) of your total time-and-a-half overtime pay.</p>
+                </details>
+                <details>
+                    <summary>What happens if my income is above $150,000 Single ($300,000 Joint)?</summary>
+                    <p>Both deductions phase down by $100 for every $1,000 of Modified AGI above $150,000 ($300,000 Married Filing Jointly). For a Single filer at $275,000 MAGI, the $12,500 overtime cap phases down to $0.</p>
+                </details>
+                <details>
+                    <summary>Do I get these savings in every paycheck or when I file my 2026 tax return?</summary>
+                    <p>Unless your employer updates federal withholding tables mid-year or you adjust Form W-4, you receive the tax savings as a larger federal refund (or smaller balance due) when filing your 2026 return in early 2027.</p>
+                </details>
+            </div>
+
+            <p style="font-size: 12px; color: #64748b; margin-top: 18px;">
+                <em>Disclaimer: This calculator provides an educational federal income tax estimate using 2026 progressive IRS bracket thresholds and OBBBA statutory caps ($12,500/$25,000). It is not individualized CPA or legal tax advice. Confirm final W-2 reporting boxes with your tax preparer.</em>
+            </p>
+
+            <section style="margin-top: 22px; padding: 18px; border-radius: 14px; background: #f8fafc; border: 1px solid #e2e8f0;">
+                <h3 style="margin-top: 0; font-size: 16px;">Related Wage, Tip &amp; Tax Calculators</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px;">
+                    <a href="/tools/hourly-pay-calculator/" class="omni-toc-pill">Hourly Pay &amp; 1.5× Overtime</a>
+                    <a href="/tools/tip-calculator/" class="omni-toc-pill">Cleaning Tip Split Calculator</a>
+                    <a href="/tools/1099-vs-w2-cleaning-labor-calculator/" class="omni-toc-pill">1099 vs W-2 Labor Cost</a>
+                    <a href="/tools/cleaning-quote-calculator/" class="omni-toc-pill">Cleaning Quote Calculator</a>
+                    <a href="/tools/soft-wash-bleach-dilution-calculator/" class="omni-toc-pill">Soft Wash Bleach Calculator</a>
+                </div>
+            </section>
+        </article>
+
+        <!-- Right Sticky Interactive Calculator -->
+        <aside class="omni-calculator-sticky">
+            <div class="omni-calculator-widget" id="tax-widget">
+                <div class="widget-header">
+                    <h2>2026 Tips &amp; Overtime Tax Calculator</h2>
+                    <span class="widget-badge">OBBBA 2026 IRS</span>
+                </div>
+
+                <div class="widget-body">
+                    <div class="tx-tabs" role="tablist">
+                        <button type="button" class="tx-tab active" data-tab="both">Both (Tips + OT)</button>
+                        <button type="button" class="tx-tab" data-tab="ot">Overtime Only</button>
+                        <button type="button" class="tx-tab" data-tab="tips">Tips Only</button>
+                    </div>
+
+                    <div class="omni-input-row">
+                        <label for="filingStatus">Filing Status (2026)</label>
+                        <select id="filingStatus" class="omni-select">
+                            <option value="single" selected>Single ($12.5k OT / $25k Tips cap)</option>
+                            <option value="mfj">Married Filing Jointly ($25k / $25k)</option>
+                            <option value="hoh">Head of Household ($12.5k / $25k)</option>
+                        </select>
+                    </div>
+
+                    <div class="omni-input-row">
+                        <label for="baseAnnual">Base Annual Wages (Excl. OT &amp; Tips)</label>
+                        <div class="omni-input-unit">
+                            <input type="number" id="baseAnnual" value="46000" min="0" max="500000" step="1000">
+                            <span>$/yr</span>
+                        </div>
+                    </div>
+
+                    <!-- Overtime Section -->
+                    <div id="sec-ot">
+                        <div class="omni-input-row">
+                            <label for="regHourly">Regular Hourly Rate (for 0.5× OT)</label>
+                            <div class="omni-input-unit">
+                                <input type="number" id="regHourly" value="24" min="7.25" max="250" step="0.5">
+                                <span>$/hr</span>
+                            </div>
+                        </div>
+                        <div class="omni-input-row">
+                            <label for="otHoursWeek">Avg. Overtime Hours / Week</label>
+                            <div class="omni-input-unit">
+                                <input type="number" id="otHoursWeek" value="8" min="0" max="60" step="1">
+                                <span>hrs/wk</span>
+                            </div>
+                        </div>
+                        <div class="omni-input-row">
+                            <label for="otWeeksYear">Weeks Worked per Year</label>
+                            <div class="omni-input-unit">
+                                <input type="number" id="otWeeksYear" value="50" min="1" max="52" step="1">
+                                <span>wks</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tips Section -->
+                    <div id="sec-tips">
+                        <div class="omni-input-row">
+                            <label for="annualTips">Annual Reported Tips (Cash + Card)</label>
+                            <div class="omni-input-unit">
+                                <input type="number" id="annualTips" value="4500" min="0" max="100000" step="250">
+                                <span>$/yr</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Results -->
+                    <div class="tx-hero-savings">
+                        <div class="tx-hero-lbl">Estimated 2026 Federal Tax Savings</div>
+                        <div class="tx-hero-val" id="res-tax-saved">$1,536</div>
+                        <div class="tx-hero-sub" id="res-hero-sub">Total qualified deduction: $9,300 · Marginal bracket: 22%</div>
+                    </div>
+
+                    <div class="tx-kpi-grid">
+                        <div class="tx-kpi">
+                            <div class="tx-kpi-lbl">OT Premium Deduction</div>
+                            <div class="tx-kpi-val" id="res-ot-ded">$4,800</div>
+                            <div class="tx-kpi-sub" id="res-ot-sub">0.5× of $14,400 gross OT</div>
+                        </div>
+                        <div class="tx-kpi">
+                            <div class="tx-kpi-lbl">Tips Deduction</div>
+                            <div class="tx-kpi-val" id="res-tips-ded">$4,500</div>
+                            <div class="tx-kpi-sub" id="res-tips-sub">Cap: $25,000/yr</div>
+                        </div>
+                        <div class="tx-kpi">
+                            <div class="tx-kpi-lbl">Estimated Total MAGI</div>
+                            <div class="tx-kpi-val" id="res-magi">$64,900</div>
+                            <div class="tx-kpi-sub" id="res-phaseout">No MAGI phase-out</div>
+                        </div>
+                        <div class="tx-kpi">
+                            <div class="tx-kpi-lbl">FICA Still Due (7.65%)</div>
+                            <div class="tx-kpi-val" id="res-fica">$1,446</div>
+                            <div class="tx-kpi-sub">On OT + Tips combined</div>
+                        </div>
+                    </div>
+
+                    <div class="tx-note-box" id="res-breakdown-note">
+                        Federal income tax drops from <strong>$5,698</strong> to <strong>$4,162</strong> (saving <strong>$128/month</strong> in extra refund).
+                    </div>
+
+                    <div class="tx-actions">
+                        <button type="button" class="tx-btn primary" id="tx-copy-btn">📋 Copy Tax Summary</button>
+                        <button type="button" class="tx-btn" onclick="window.print()">🖨️ Print W-2 Sheet</button>
+                    </div>
+
+                    <!-- Contextual Primary CTA -->
+                    <div class="pw-contextual-cta">
+                        <div class="pw-contextual-cta-head">
+                            <span>Running a cleaning or home-service crew?</span>
+                            <span style="font-size:10px; color:#64748b; font-weight:500;">Partner</span>
+                        </div>
+                        <a href="https://bbux.me/o9xAj2b5" target="_blank" rel="sponsored noopener noreferrer" class="pw-contextual-cta-btn">
+                            Track employee overtime, tips &amp; W-2 payroll automatically in Housecall Pro &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="../../index.html" class="brand">Pure<span>Wear</span> Calculators</a>
+                <p>Precision utility tools for independent cleaners, hourly workers, and commercial service businesses.</p>
+            </div>
+            <div class="footer-links">
+                <a href="../../index.html">Home</a>
+                <a href="../index.html">All Calculators</a>
+                <a href="../../resources.html">Resources</a>
+                <a href="../../about.html">About</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+      var activeTab = 'both';
+      var lastSummary = '';
+
+      // 2026 Federal Progressive Income Tax Brackets & Standard Deductions (IRS inflation-adjusted)
+      var STD_DED = { single: 16100, mfj: 32200, hoh: 24150 };
+      var BRACKETS = {
+        single: [
+          [12400, 0.10], [50400, 0.12], [105700, 0.22],
+          [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]
+        ],
+        mfj: [
+          [24800, 0.10], [100800, 0.12], [211400, 0.22],
+          [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]
+        ],
+        hoh: [
+          [17700, 0.10], [67450, 0.12], [105700, 0.22],
+          [201750, 0.24], [256200, 0.32], [640600, 0.35], [Infinity, 0.37]
+        ]
+      };
+
+      function calcFedTax(taxableIncome, status) {
+        var inc = Math.max(0, taxableIncome);
+        var brackets = BRACKETS[status];
+        var tax = 0;
+        var prev = 0;
+        var marginal = 0.10;
+        for (var i = 0; i < brackets.length; i++) {
+          var cap = brackets[i][0];
+          var rate = brackets[i][1];
+          if (inc > prev) {
+            var slice = Math.min(inc, cap) - prev;
+            tax += slice * rate;
+            marginal = rate;
+            prev = cap;
+          } else {
+            break;
+          }
+        }
+        return { tax: tax, marginal: marginal };
+      }
+
+      function fmt(n) {
+        return '$' + Math.round(n).toLocaleString();
+      }
+
+      function setTab(t) {
+        activeTab = t;
+        document.querySelectorAll('.tx-tab').forEach(function (b) {
+          b.classList.toggle('active', b.dataset.tab === t);
+        });
+        document.getElementById('sec-ot').style.display = t === 'tips' ? 'none' : '';
+        document.getElementById('sec-tips').style.display = t === 'ot' ? 'none' : '';
+        recalc();
+      }
+
+      function recalc() {
+        var status = document.getElementById('filingStatus').value;
+        var base = Math.max(0, parseFloat(document.getElementById('baseAnnual').value) || 0);
+        var hourly = Math.max(0, parseFloat(document.getElementById('regHourly').value) || 0);
+        var otHrsWk = activeTab === 'tips' ? 0 : Math.max(0, parseFloat(document.getElementById('otHoursWeek').value) || 0);
+        var wks = Math.max(1, Math.min(52, parseFloat(document.getElementById('otWeeksYear').value) || 50));
+        var tips = activeTab === 'ot' ? 0 : Math.max(0, parseFloat(document.getElementById('annualTips').value) || 0);
+
+        var annualOtHours = otHrsWk * wks;
+        var grossOtPay = annualOtHours * hourly * 1.5;
+        var rawOtPremium = annualOtHours * hourly * 0.5;
+        var magi = base + grossOtPay + tips;
+
+        // OBBBA Phase-out: -$100 per $1,000 over $150k Single/HOH ($300k MFJ)
+        var phaseThresh = status === 'mfj' ? 300000 : 150000;
+        var excessThousands = magi > phaseThresh ? Math.floor((magi - phaseThresh) / 1000) : 0;
+        var phaseReduction = excessThousands * 100;
+
+        var otCapBase = status === 'mfj' ? 25000 : 12500;
+        var tipsCapBase = 25000;
+
+        var effOtCap = Math.max(0, otCapBase - phaseReduction);
+        var effTipsCap = Math.max(0, tipsCapBase - phaseReduction);
+
+        var qualOtDed = Math.min(rawOtPremium, effOtCap);
+        var qualTipsDed = Math.min(tips, effTipsCap);
+        var totalDed = qualOtDed + qualTipsDed;
+
+        var stdDed = STD_DED[status];
+        var taxableBefore = Math.max(0, magi - stdDed);
+        var taxableAfter = Math.max(0, magi - stdDed - totalDed);
+
+        var beforeRes = calcFedTax(taxableBefore, status);
+        var afterRes = calcFedTax(taxableAfter, status);
+        var taxSaved = Math.max(0, beforeRes.tax - afterRes.tax);
+        var ficaOnOtTips = (grossOtPay + tips) * 0.0765;
+
+        document.getElementById('res-tax-saved').textContent = fmt(taxSaved);
+        document.getElementById('res-hero-sub').textContent =
+          'Qualified deduction: ' + fmt(totalDed) + ' · Top marginal bracket: ' + Math.round(beforeRes.marginal * 100) + '%';
+
+        document.getElementById('res-ot-ded').textContent = fmt(qualOtDed);
+        document.getElementById('res-ot-sub').textContent =
+          activeTab === 'tips' ? 'Overtime not included' : '0.5× premium of ' + fmt(grossOtPay) + ' gross OT';
+
+        document.getElementById('res-tips-ded').textContent = fmt(qualTipsDed);
+        document.getElementById('res-tips-sub').textContent =
+          activeTab === 'ot' ? 'Tips not included' : 'Effective cap: ' + fmt(effTipsCap) + '/yr';
+
+        document.getElementById('res-magi').textContent = fmt(magi);
+        document.getElementById('res-phaseout').textContent =
+          phaseReduction > 0 ? 'Phase-out applied (-' + fmt(phaseReduction) + ' cap)' : 'Full cap (under $' + (phaseThresh / 1000) + 'k MAGI)';
+
+        document.getElementById('res-fica').textContent = fmt(ficaOnOtTips);
+
+        document.getElementById('res-breakdown-note').innerHTML =
+          'Estimated 2026 federal income tax drops from <strong>' + fmt(beforeRes.tax) +
+          '</strong> to <strong>' + fmt(afterRes.tax) +
+          '</strong> — worth about <strong>' + fmt(taxSaved / 12) + '/month</strong> in extra tax refund. (7.65% FICA still applies.)';
+
+        lastSummary = [
+          'PureWear 2026 No Tax on Tips & Overtime Estimate (' + status.toUpperCase() + ')',
+          'Estimated Total MAGI: ' + fmt(magi),
+          'Qualified Overtime Premium Deduction (0.5x FLSA): ' + fmt(qualOtDed),
+          'Qualified Tips Deduction: ' + fmt(qualTipsDed),
+          'Total New 2026 Deduction: ' + fmt(totalDed),
+          'Federal Income Tax: ' + fmt(beforeRes.tax) + ' -> ' + fmt(afterRes.tax),
+          'Estimated Federal Tax Refund Savings: ' + fmt(taxSaved) + ' (' + fmt(taxSaved / 12) + '/mo)',
+          'Note: 7.65% FICA on OT + Tips (' + fmt(ficaOnOtTips) + ') still applies.'
+        ].join('\n');
+      }
+
+      document.querySelectorAll('.tx-tab').forEach(function (b) {
+        b.addEventListener('click', function () { setTab(b.dataset.tab); });
+      });
+
+      ['filingStatus', 'baseAnnual', 'regHourly', 'otHoursWeek', 'otWeeksYear', 'annualTips'].forEach(function (id) {
+        var el = document.getElementById(id);
+        el.addEventListener('input', recalc);
+        el.addEventListener('change', recalc);
+      });
+
+      document.getElementById('tx-copy-btn').addEventListener('click', function () {
+        var btn = this;
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(lastSummary).then(function () {
+            btn.textContent = '✅ Copied Summary!';
+            setTimeout(function () { btn.textContent = '📋 Copy Tax Summary'; }, 1800);
+          });
+        }
+      });
+
+      recalc();
+    })();
+    </script>
+</body>
+</html>
