@@ -1,6 +1,16 @@
-// js/tools-data.js - Complete 34 Cleaning Business Calculators & Utilities
+// js/tools-data.js - Complete 35 Cleaning Business Calculators & Utilities
 
 const TOOLS_DATA = [
+    {
+        id: "move-out-cleaning-checklist",
+        title: "Move Out Cleaning Checklist (Free Printable PDF)",
+        icon: "✅",
+        desc: "Interactive room-by-room move-out cleaning checklist highlighting the top 10 landlord deposit traps, pet/carpet add-ons, local progress auto-save & instant PDF export.",
+        category: "ops",
+        tag: "New",
+        featured: true,
+        url: "/tools/move-out-cleaning-checklist/"
+    },
     {
         id: "soft-wash-bleach-dilution-calculator",
         title: "Bleach Dilution Calculator for Pressure Washing & Soft Wash",

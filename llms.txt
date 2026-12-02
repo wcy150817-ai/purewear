@@ -45,6 +45,7 @@
 - [Mileage Reimbursement Calculator](https://tool.purewearspace.com/tools/mileage-reimbursement-calculator/): Computes route travel reimbursement and vehicle deduction cost per cleaning job.
 
 ## Operations, HR & Client Templates
+- [Move Out Cleaning Checklist (Free Printable PDF)](https://tool.purewearspace.com/tools/move-out-cleaning-checklist/): Interactive room-by-room move-out checklist flagging top 10 landlord security-deposit traps, customizable pet/carpet/patio add-ons, browser progress auto-save, and one-click clean printable PDF export.
 - [Janitorial Performance Evaluation Sample & Rubric](https://tool.purewearspace.com/tools/performance-review/): Interactive 1–5 scoring rubric and appraisal comment generator for cleaning staff.
 - [Employee Shift Schedule Generator](https://tool.purewearspace.com/tools/schedule-generator/): Builds weekly solo and team shift schedules for residential and commercial routes.
 - [On-Call Rotation Generator](https://tool.purewearspace.com/tools/on-call-rotation-generator/): Creates fair emergency and weekend coverage rotations for custodial crews.

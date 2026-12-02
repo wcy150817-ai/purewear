@@ -53,7 +53,7 @@
             <a href="../index.html" class="nav-link">Home</a>
             <a href="index.html" class="nav-link active">All Calculators</a>
             <a href="../resources.html" class="nav-link">Resources</a>
-            <a href="#catPills" class="nav-shop-btn" onclick="document.getElementById('toolSearch').focus()">🔍 Filter 34 Tools</a>
+            <a href="#catPills" class="nav-shop-btn" onclick="document.getElementById('toolSearch').focus()">🔍 Filter 35 Tools</a>
         </div>
     </nav>
 
@@ -67,7 +67,7 @@
         </nav>
 
         <div class="omni-hero-badge">
-            DIRECTORY OF 34 SPECIALIZED UTILITIES • ISSA & OSHA CALIBRATED
+            DIRECTORY OF 35 SPECIALIZED UTILITIES • ISSA & OSHA CALIBRATED
         </div>
         
         <h1>Professional Cleaning <span class="highlight">Calculators & Utilities</span></h1>
@@ -80,18 +80,18 @@
         <div class="omni-search-wrapper">
             <div class="omni-search-container">
                 <span class="omni-search-icon">🔍</span>
-                <input type="text" id="toolSearch" class="omni-search-input" placeholder="Search 34 calculators (e.g. soft wash, overtime tax, quote, dilution, tips)..." oninput="handleSearch(this.value)">
+                <input type="text" id="toolSearch" class="omni-search-input" placeholder="Search 35 calculators (e.g. move out checklist, soft wash, overtime tax, quote)..." oninput="handleSearch(this.value)">
             </div>
         </div>
 
         <!-- 快速搜索热门关键词胶囊 -->
         <div class="omni-search-tags">
             <span style="font-weight: 700; margin-right: 4px;">Popular:</span>
+            <a class="omni-tag-pill" href="javascript:void(0)" onclick="searchDirectory('move out')">✅ Move-Out PDF</a>
             <a class="omni-tag-pill" href="javascript:void(0)" onclick="searchDirectory('soft wash')">💦 Soft Wash SH</a>
             <a class="omni-tag-pill" href="javascript:void(0)" onclick="searchDirectory('overtime')">🧾 2026 Tips &amp; OT Tax</a>
             <a class="omni-tag-pill" href="javascript:void(0)" onclick="searchDirectory('quote')">🧹 Cleaning Quote</a>
             <a class="omni-tag-pill" href="javascript:void(0)" onclick="searchDirectory('dilution')">🧪 Chemical Dilution</a>
-            <a class="omni-tag-pill" href="javascript:void(0)" onclick="searchDirectory('schedule')">📅 Shift Schedule</a>
             <a class="omni-tag-pill" href="javascript:void(0)" onclick="searchDirectory('safety')">☠️ Safety Checker</a>
         </div>
 
@@ -106,7 +106,7 @@
             <div class="omni-category-card" onclick="filterTools('ops')" style="cursor: pointer;">
                 <div class="omni-cat-icon">📅</div>
                 <div class="omni-cat-name">Shifts & Operations</div>
-                <div class="omni-cat-count">8 calculators</div>
+                <div class="omni-cat-count">9 calculators</div>
             </div>
 
             <div class="omni-category-card" onclick="filterTools('safety')" style="cursor: pointer;">
@@ -129,15 +129,29 @@
         <!-- 分类过滤按钮条 -->
         <div style="display: flex; gap: 8px; flex-wrap: wrap; margin: 32px 0 24px; align-items: center;" id="catPills">
             <span style="font-size: 13px; font-weight: 700; color: var(--text-muted); margin-right: 4px;">Filter by:</span>
-            <button class="omni-action-btn" id="btn-all" style="background: var(--omni-blue); color: #fff; border-color: var(--omni-blue);" onclick="filterTools('all')">All Calculators (34)</button>
+            <button class="omni-action-btn" id="btn-all" style="background: var(--omni-blue); color: #fff; border-color: var(--omni-blue);" onclick="filterTools('all')">All Calculators (35)</button>
             <button class="omni-action-btn" id="btn-popular" onclick="filterTools('popular')">⭐ Popular Flagships</button>
             <button class="omni-action-btn" id="btn-pricing" onclick="filterTools('pricing')">🧹 Quotes & Pricing (18)</button>
-            <button class="omni-action-btn" id="btn-ops" onclick="filterTools('ops')">📅 Shifts & Operations (8)</button>
+            <button class="omni-action-btn" id="btn-ops" onclick="filterTools('ops')">📅 Shifts & Operations (9)</button>
             <button class="omni-action-btn" id="btn-safety" onclick="filterTools('safety')">🧪 Chemical & Safety (8)</button>
         </div>
 
         <!-- 工具卡片网格 -->
         <div id="all-tools-container" class="card-grid">
+            <a href="/tools/move-out-cleaning-checklist/" class="omni-tool-card" data-category="ops">
+                <div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">
+                        <span style="font-size: 24px; line-height: 1;">✅</span>
+                        <span style="font-size: 10px; font-weight: 700; color: #059669; background: #ECFDF5; padding: 2px 7px; border-radius: 4px; border: 1px solid #A7F3D0;">FREE PDF</span>
+                    </div>
+                    <div class="omni-tool-card-title">Move Out Cleaning Checklist (Free Printable PDF)</div>
+                    <div class="omni-tool-card-desc">Interactive room-by-room move-out checklist highlighting top 10 landlord deposit traps, pet/carpet add-ons &amp; clean PDF export.</div>
+                </div>
+                <div style="margin-top: 16px; padding-top: 10px; border-top: 1px solid var(--border-light); display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; color: var(--omni-blue);">
+                    <span>Open Checklist</span>
+                    <span>→</span>
+                </div>
+            </a>
             <a href="/tools/soft-wash-bleach-dilution-calculator/" class="omni-tool-card" data-category="safety">
                 <div>
                     <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">
