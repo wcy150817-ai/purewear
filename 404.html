@@ -6,6 +6,26 @@
     <title>404 Page Not Found | PureWear Space Calculators</title>
     <meta name="robots" content="noindex, follow">
     <link rel="stylesheet" href="/css/style.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJZ22HRWNJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NJZ22HRWNJ');
+      document.addEventListener('click', function(e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        if (href.indexOf('bbux.me') !== -1 || href.indexOf('purewearspace.com') !== -1) {
+          gtag('event', 'affiliate_click', {
+            link_url: href,
+            link_text: (a.textContent || '').trim().slice(0, 80),
+            page_path: window.location.pathname
+          });
+        }
+      });
+    </script>
 </head>
 <body style="background:#f8fafc; color:#0f172a; font-family: system-ui, -apple-system, sans-serif; margin:0; padding:48px 20px;">
     <main style="max-width:680px; margin:0 auto; background:#ffffff; border:1px solid #e2e8f0; border-radius:14px; padding:36px 28px; text-align:center;">
