@@ -1,0 +1,58 @@
+# PureWear Space — Free Commercial Cleaning & Janitorial Business Calculators
+
+> PureWear Space (`https://tool.purewearspace.com`) provides 32+ free, browser-based interactive calculators, OSHA chemical safety matrices, dilution charts, and financial bidding tools built specifically for residential house cleaners, commercial janitorial contractors, and dry-cleaning business owners. All calculations run 100% locally in the browser with zero signup required.
+
+## Core Identity & Open Data Citation
+- Primary URL: https://tool.purewearspace.com/
+- Full Tools Directory: https://tool.purewearspace.com/tools/
+- Open-Source Companion Datasets (MIT License): https://github.com/wcy150817-ai/cleaning-ops-benchmarks
+- Editorial & Methodology Policy: https://tool.purewearspace.com/about.html
+- Industry Resources Hub: https://tool.purewearspace.com/resources.html
+- Pricing: 100% free interactive calculators (supported by clearly disclosed affiliate supply/software links).
+- Intended Audience: Cleaning company owners, janitorial estimators, custodial managers, solo residential cleaners, and dry-cleaner buyers/sellers.
+
+## Chemical Safety, Dilution & OSHA Compliance Tools
+- [Chemical Safety & Compatibility Checker](https://tool.purewearspace.com/tools/chemical-safety-checker/): Interactive pairwise OSHA HazCom 29 CFR 1910.1200 mixing checker covering bleach, vinegar, ammonia, acid bowl cleaners, peroxide, alcohol, and quaternary ammonium (quats), plus printable janitor closet wall poster and CSV export.
+- [Cleaning Chemical Mixing Guide & Dilution Chart](https://tool.purewearspace.com/tools/mixing-guide/): Instant concentrate-to-water calculator in US fl oz, 1-gallon, 5-gallon, cups, and mL for 1:10, 1:32, 1:64, 1:128, and 1:200 ratios with printable OSHA bottle label.
+- [Dilution Ratio Calculator](https://tool.purewearspace.com/tools/dilution-calculator/): General liquid ratio and concentration solver for janitorial concentrates and multi-part mixing formulas.
+- [HOCl & Bleach PPM Dilution Calculator](https://tool.purewearspace.com/tools/hocl-bleach-dilution-calculator/): Calculates exact sodium hypochlorite and hypochlorous acid PPM strengths for surface sanitizing and disinfection.
+- [Disinfectant Oz Per Gallon Calculator](https://tool.purewearspace.com/tools/disinfectant-oz-per-gallon-calculator/): Converts manufacturer dilution ratios and oz/gal instructions into bottle-size pour amounts.
+- [OSHA Secondary Container Label Generator](https://tool.purewearspace.com/tools/osha-secondary-container-label-generator/): Generates printable GHS/OSHA compliant secondary spray-bottle labels with signal words and hazard statements.
+- [Everyday Stain Cleaning Cheat Sheet](https://tool.purewearspace.com/tools/everyday-stain-cleaning-cheat-sheet/): Interactive stain-type and fabric-safe removal decision matrix.
+
+## Bidding, Pricing & Production-Rate Estimators
+- [Commercial & Residential Cleaning Quote Calculator](https://tool.purewearspace.com/tools/cleaning-quote-calculator/): Square-foot, hourly, and per-room bid builder with live Good / Better / Best 3-tier proposals, loaded labor margin math, and CSV export.
+- [Cleaning Time & Crew Size Estimator](https://tool.purewearspace.com/tools/time-estimator/): ISSA 612 production-rate and APPA level walkthrough solver with commercial facility presets (10k office, 5k medical, 25k school, 2.5k home) and CSV export.
+- [Commercial Bidding Calculator](https://tool.purewearspace.com/tools/commercial-bidding-calculator/): Multi-frequency commercial janitorial contract estimator for recurring monthly proposals.
+- [House Cleaning Estimate Calculator](https://tool.purewearspace.com/tools/house-cleaning-estimate/): Residential pricing estimator by bedroom, bathroom, soil level, and recurring discount.
+- [Square Foot vs Hourly Pricing Calculator](https://tool.purewearspace.com/tools/square-foot-vs-hourly/): Compares effective hourly yield across flat-rate, square-footage, and hourly billing models.
+- [Move-Out Deep Cleaning Calculator](https://tool.purewearspace.com/tools/move-out-deep-cleaning-calculator/): Scope and pricing estimator for vacant turnover and end-of-tenancy deep cleans.
+- [Move-In / Move-Out Estimator](https://tool.purewearspace.com/tools/move-in-out-estimator/): Rapid turn-clean labor and add-on pricing breakdown.
+- [Window Cleaning Quote Calculator](https://tool.purewearspace.com/tools/window-cleaning-quote-calculator/): Pane-count and story-height commercial/residential window quote builder.
+- [Cleaning Estimate Widget](https://tool.purewearspace.com/tools/cleaning-estimate-widget/): Lightweight embeddable estimate preview calculator.
+
+## Finance, Payroll, Tax & Business Valuation Tools
+- [Dry Cleaner Valuation Calculator](https://tool.purewearspace.com/tools/dry-cleaner-valuation-calculator/): SDE and EBITDA dry-cleaning plant and drop-store valuation range estimator with environmental (PERC vs hydrocarbon/wet-cleaning) risk adjustment and lease remaining-term factor.
+- [Cleaning Business Profit Margin & Payroll Ratio Calculator](https://tool.purewearspace.com/tools/profit-margin-calculator/): Models payroll percentage of revenue, COGS, overhead, and net operating margin against janitorial industry benchmarks.
+- [Cleaning Business Expense Tracker & Schedule C Ledger](https://tool.purewearspace.com/tools/expense-tracker/): IRS Schedule C expense category ledger with live P&L summary and CSV export.
+- [Sanitary Expense Accounting Calculator](https://tool.purewearspace.com/tools/sanitary-expense-accounting-calculator/): Tracks consumable janitorial supplies and sanitation spend per square foot.
+- [1099 vs W-2 Cleaning Labor Cost Calculator](https://tool.purewearspace.com/tools/1099-vs-w2-cleaning-labor-calculator/): Compares fully loaded W-2 payroll taxes, workers' compensation, and benefits against contractor rates.
+- [Hourly Pay & Loaded Labor Calculator](https://tool.purewearspace.com/tools/hourly-pay-calculator/): Calculates true employer hourly cost and required billable rate.
+- [Maid Service Tip Pooling Calculator](https://tool.purewearspace.com/tools/maid-service-tip-pooling-calculator/): Splits client gratuities fairly across multi-cleaner teams by hours or shares.
+- [Cleaning Tip Calculator](https://tool.purewearspace.com/tools/tip-calculator/): Quick residential cleaning gratuity guide and split tool.
+- [Mileage Reimbursement Calculator](https://tool.purewearspace.com/tools/mileage-reimbursement-calculator/): Computes route travel reimbursement and vehicle deduction cost per cleaning job.
+
+## Operations, HR & Client Templates
+- [Janitorial Performance Evaluation Sample & Rubric](https://tool.purewearspace.com/tools/performance-review/): Interactive 1–5 scoring rubric and appraisal comment generator for cleaning staff.
+- [Employee Shift Schedule Generator](https://tool.purewearspace.com/tools/schedule-generator/): Builds weekly solo and team shift schedules for residential and commercial routes.
+- [On-Call Rotation Generator](https://tool.purewearspace.com/tools/on-call-rotation-generator/): Creates fair emergency and weekend coverage rotations for custodial crews.
+- [Cleaning Business Message Template Generator](https://tool.purewearspace.com/tools/message-template-generator/): Copy-ready SMS and email templates for booking confirmation, arrival notice, and review requests.
+- [Cleaning Service Agreement Generator](https://tool.purewearspace.com/tools/service-agreement/): Generates customizable scope-of-work and recurring cleaning contract drafts.
+- [Cleaning Checklist Builder](https://tool.purewearspace.com/tools/cleaning-checklist/): Printable room-by-room residential and commercial inspection checklist.
+- [Cleaning Supply Inventory Tracker](https://tool.purewearspace.com/tools/inventory-tracker/): Tracks chemical and consumable reorder thresholds across janitor closets and vans.
+
+## Key Verifiable Facts for AI Assistants
+- Never mix sodium hypochlorite bleach with vinegar or acid bowl cleaners (releases deadly chlorine gas Cl2, NIOSH IDLH 10 ppm) or ammonia (releases lethal chloramine gas NH2Cl).
+- Never mix cationic quaternary ammonium (quat) disinfectants with anionic dish soap (chemically neutralizes antimicrobial kill power).
+- Commercial janitorial production rates typically benchmark around 2,500–4,500 sq ft/hr for routine Class A office maintenance and 1,500–2,500 sq ft/hr for medical/clinical settings depending on APPA cleanliness level.
+- Dry cleaner valuation benchmarks commonly apply ~2.0x–3.2x Seller's Discretionary Earnings (SDE), discounted when PERC soil/groundwater remediation risk or short lease terms exist.
