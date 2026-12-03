@@ -21,7 +21,7 @@
       "@type": "Article",
       "headline": "Cleaning Chemical Dilution Ratio Formula & Calculator",
       "description": "Dilution ratio formula for cleaning chemicals: concentrate = volume / (ratio + 1). Worked examples, ratio-to-percent conversion, C1V1=C2V2, a ratio table, and a calculator with a live pie chart.",
-      "dateModified": "2026-10-11",
+      "dateModified": "2026-12-03",
       "mainEntityOfPage": "https://tool.purewearspace.com/tools/dilution-calculator/",
       "author": {
         "@type": "Organization",
@@ -175,7 +175,7 @@
                 <span class="sep">•</span>
                 <span>Every number here is computed arithmetic or attributed to a named public source</span>
                 <span class="sep">•</span>
-                <span style="color: #10B981; font-weight: 700;">● Updated October 2026</span>
+                <span style="color: #10B981; font-weight: 700;">● Updated December 2026</span>
             </div>
 
             <!-- 页面快速跳转锚点栏 (Omni TOC Navigation) -->
@@ -235,6 +235,79 @@
             <p>
                 <strong>Going backward.</strong> If you know how much concentrate you poured and want the ratio, divide the total volume by the concentrate volume and subtract 1. A 32 fl oz bottle containing 1 fl oz of concentrate is 32 ÷ 1 − 1 = 31, so the mix is 1:31, not 1:32. That one-ounce difference in how people read the label is exactly why the convention matters.
             </p>
+
+            <h2 id="ab-word-problems">General A:B Liquid Ratio Word Problems (e.g., "2 Parts Concentrate to 5 Parts Water" &amp; 1:200)</h2>
+            <p>
+                Not every mixing instruction starts with <code>1:X</code>. When a bottle label, trade exam, or recipe specifies <strong>A parts concentrate to B parts water</strong> (for example, <em>"2 parts concentrate to 5 parts water"</em>), add both numbers to find total parts (<code>A + B</code>), then scale by your container size:
+            </p>
+            <div class="omni-formula-box">
+                <strong>Concentrate = Total Volume × A ÷ (A + B)</strong><br>
+                <strong>Water = Total Volume × B ÷ (A + B)</strong><br>
+                <span style="font-size:12px; color:#475569;">Example (2:5 in 35 fl oz): Total parts = 2 + 5 = 7 &rarr; Concentrate = 35 × 2 ÷ 7 = <strong>10.00 fl oz</strong>; Water = 35 × 5 ÷ 7 = <strong>25.00 fl oz</strong> (28.57% concentrate).</span>
+            </div>
+
+            <div style="margin:16px 0 22px; padding:16px 18px; border-radius:14px; background:#f8fafc; border:1px solid #cbd5e1;">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+                    <strong style="font-size:14px; color:#0f172a;">🧮 Quick A:B Liquid Ratio &amp; 1:200 Word-Problem Solver</strong>
+                    <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                        <button type="button" class="omni-action-btn" style="padding:3px 8px; font-size:11px;" onclick="setAbPreset(2,5,35,'fl oz')">2:5 (35 oz)</button>
+                        <button type="button" class="omni-action-btn" style="padding:3px 8px; font-size:11px;" onclick="setAbPreset(1,200,128,'fl oz')">1:200 (1 gal)</button>
+                        <button type="button" class="omni-action-btn" style="padding:3px 8px; font-size:11px;" onclick="setAbPreset(1,200,32,'fl oz')">1:200 (32 oz)</button>
+                    </div>
+                </div>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr)); gap:8px;">
+                    <div>
+                        <label for="abA" style="display:block; font-size:11px; font-weight:700; color:#475569; margin-bottom:3px;">Parts Concentrate (A)</label>
+                        <input id="abA" type="number" value="2" min="0.1" step="0.1" style="width:100%; padding:7px 9px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700;" oninput="calcAbRatio()">
+                    </div>
+                    <div>
+                        <label for="abB" style="display:block; font-size:11px; font-weight:700; color:#475569; margin-bottom:3px;">Parts Water (B)</label>
+                        <input id="abB" type="number" value="5" min="0.1" step="0.1" style="width:100%; padding:7px 9px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700;" oninput="calcAbRatio()">
+                    </div>
+                    <div>
+                        <label for="abVol" style="display:block; font-size:11px; font-weight:700; color:#475569; margin-bottom:3px;">Total Volume</label>
+                        <input id="abVol" type="number" value="35" min="0.1" step="1" style="width:100%; padding:7px 9px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700;" oninput="calcAbRatio()">
+                    </div>
+                    <div>
+                        <label for="abUnit" style="display:block; font-size:11px; font-weight:700; color:#475569; margin-bottom:3px;">Unit</label>
+                        <select id="abUnit" style="width:100%; padding:7px 9px; border:1px solid #cbd5e1; border-radius:8px; font-weight:700; background:#fff;" onchange="calcAbRatio()">
+                            <option value="fl oz" selected>fl oz</option>
+                            <option value="mL">mL</option>
+                            <option value="L">L</option>
+                            <option value="gal">gal</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="abResultOut" style="margin-top:10px; padding:10px 12px; border-radius:9px; background:#eff6ff; border:1px solid #bfdbfe; font-size:12.5px; color:#1e3a8a; font-weight:600;">
+                    2:5 ratio in 35 fl oz (7 total parts): <strong>10.00 fl oz concentrate</strong> + <strong>25.00 fl oz water</strong> (28.57% concentrate).
+                </div>
+                <p style="margin:8px 0 0; font-size:12px; color:#475569;">
+                    Mixing 12.5% bleach for exterior siding or roof soft washing? Use our dedicated <a href="/tools/soft-wash-bleach-dilution-calculator/">Soft Wash &amp; Pressure Washing Bleach Dilution Calculator</a>, or download a printable <a href="/tools/move-out-cleaning-checklist/">Move Out Cleaning Checklist PDF</a>.
+                </p>
+            </div>
+            <script>
+            function setAbPreset(a, b, v, u) {
+              document.getElementById('abA').value = a;
+              document.getElementById('abB').value = b;
+              document.getElementById('abVol').value = v;
+              document.getElementById('abUnit').value = u;
+              calcAbRatio();
+            }
+            function calcAbRatio() {
+              var a = Math.max(0.01, parseFloat(document.getElementById('abA').value) || 1);
+              var b = Math.max(0.01, parseFloat(document.getElementById('abB').value) || 1);
+              var v = Math.max(0.01, parseFloat(document.getElementById('abVol').value) || 32);
+              var u = document.getElementById('abUnit').value || 'fl oz';
+              var tot = a + b;
+              var chem = v * a / tot;
+              var water = v * b / tot;
+              var pct = (a / tot) * 100;
+              document.getElementById('abResultOut').innerHTML =
+                a + ':' + b + ' ratio in ' + v + ' ' + u + ' (' + tot.toFixed(1).replace(/\.0$/, '') + ' total parts): ' +
+                '<strong>' + chem.toFixed(2) + ' ' + u + ' concentrate</strong> + ' +
+                '<strong>' + water.toFixed(2) + ' ' + u + ' water</strong> (' + pct.toFixed(2) + '% concentrate).';
+            }
+            </script>
 
             <h2 id="conventions">Two Conventions You Will Meet on Labels</h2>
             <p>
@@ -518,6 +591,7 @@
                     <button type="button" class="omni-action-btn" style="padding: 4px 8px; font-size: 11px;" onclick="setRatio(32)">1:32 (Spray)</button>
                     <button type="button" class="omni-action-btn" style="padding: 4px 8px; font-size: 11px;" onclick="setRatio(64)">1:64 (Disinfect)</button>
                     <button type="button" class="omni-action-btn" style="padding: 4px 8px; font-size: 11px;" onclick="setRatio(128)">1:128 (Floors)</button>
+                    <button type="button" class="omni-action-btn" style="padding: 4px 8px; font-size: 11px;" onclick="setRatio(200)">1:200 (Sanitize)</button>
                     <button type="button" class="omni-action-btn" style="padding: 4px 8px; font-size: 11px;" onclick="setRatio(256)">1:256 (Glass)</button>
                 </div>
 
