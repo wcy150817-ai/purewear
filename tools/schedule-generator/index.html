@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Free Cleaning Employee Shift Schedule Generator &amp; Crew Rota Template (2026 Developer &amp; Ops Tool) | PureWear Space</title>
-    <meta name="description" content="Generate balanced weekly employee shift schedules for residential and commercial cleaning crews. Track regular vs overtime hours, calculate payroll costs, and export printable team rotas.">
+    <title>Employee Shift Schedule Maker &amp; Cleaning Crew Rota Generator (2026) | PureWear</title>
+    <meta name="description" content="Free employee shift work schedule maker &amp; weekly cleaning crew rota generator. Track FLSA 40-hour overtime, payroll costs, copy SMS rosters &amp; export CSV or PDF.">
     <link rel="canonical" href="https://tool.purewearspace.com/tools/schedule-generator/" />
     
     <!-- Open Graph -->
@@ -27,10 +27,10 @@
     },
     {
       "@type": "Article",
-      "headline": "Free Cleaning Employee Shift Schedule Generator & Crew Rota Template (2026 Developer & Ops Tool)",
+      "headline": "Employee Shift Schedule Maker & Cleaning Crew Rota Generator (2026)",
       "url": "https://tool.purewearspace.com/tools/schedule-generator/",
       "datePublished": "2026-10-16",
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-04",
       "author": {
         "@type": "Organization",
         "name": "PureWear Commercial Cleaning Operations Research Desk"
@@ -437,11 +437,11 @@ html, body {
                 <a href="../" style="color:#2563EB; text-decoration:none;">Tools</a> &gt; 
                 <span>Shift Schedule Generator</span>
             </p>
-            <h1 style="font-size:2.35rem; font-weight:900; color:#0F172A; line-height:1.2; margin-bottom:12px;">
-                Free Cleaning Employee Shift Schedule Generator &amp; Crew Rota Template (2026 Developer &amp; Ops Tool)
+            <h1 style="font-size:2.2rem; font-weight:900; color:#0F172A; line-height:1.2; margin-bottom:12px;">
+                Employee Shift Schedule Maker &amp; Cleaning Crew Rota Generator (2026)
             </h1>
-            <p style="font-size:1.1rem; color:#475569; line-height:1.65; max-width:920px;">
-                Building balanced, profitable, and compliant weekly work schedules is among the most demanding operational challenges in residential cleaning and commercial janitorial management. Use this interactive crew rota generator to plan weekly shifts, track regular vs. overtime labor hours in real time, audit your total gross payroll budget, and generate high-contrast, ink-friendly printed schedules for field bulletin boards.
+            <p style="font-size:1.05rem; color:#475569; line-height:1.65; max-width:920px;">
+                Build balanced, overtime-free weekly shift schedules for solo house cleaners, 2-person residential teams, and commercial night janitorial crews. Track FLSA 40-hour overtime thresholds and gross payroll live, copy a ready-to-text crew roster, or export CSV &amp; printable PDF rotas.
             </p>
         </header>
 
@@ -449,30 +449,30 @@ html, body {
         <section class="scheduler-card" id="schedule-tool-section">
             <div class="scheduler-header-row">
                 <div>
-                    
-                <div class="pw-contextual-cta" style="margin: 14px 20px 6px; padding: 12px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px;">
-                    <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
-                        <span style="font-size: 12px; color: #334155; font-weight: 600; line-height: 1.4;">Tired of manually texting weekly shift changes?</span>
-                        <span style="font-size: 10px; color: #94a3b8; white-space: nowrap;">Partner</span>
-                    </div>
-                    <a href="https://bbux.me/o9xAj2b5" target="_blank" rel="sponsored noopener" style="display:block; text-align:center; background:#2563eb; color:#ffffff !important; padding:9px 12px; border-radius:8px; font-weight:700; font-size:12.5px; text-decoration:none !important; line-height:1.35;">Automate recurring cleaning routes & crew dispatch in Housecall Pro &rarr;</a>
-                </div>
-
-<h2 class="scheduler-title">Weekly Crew Shift Rota &amp; Overtime Auditor</h2>
-                    <div class="scheduler-sub">Configure crew hours, detect unbudgeted FLSA overtime risks, and export printable team rosters.</div>
+                    <h2 class="scheduler-title">Weekly Shift Schedule Maker &amp; Overtime Auditor</h2>
+                    <div class="scheduler-sub">Configure solo, pair, or commercial crew shifts, flag FLSA 40h overtime, and export CSV/SMS/PDF rosters.</div>
                 </div>
                 <div class="control-pill-group no-print">
+                    <button type="button" class="action-btn btn-outline-green" id="btnPresetSolo" onclick="applyPreset('solo')">
+                        🧍 Solo Cleaners (3)
+                    </button>
                     <button type="button" class="action-btn btn-outline-green" id="btnPresetResidential" onclick="applyPreset('residential')">
-                        🏠 Residential 2-Person Crew
+                        🏠 2-Person Teams
                     </button>
                     <button type="button" class="action-btn btn-outline-green" id="btnPresetNight" onclick="applyPreset('night')">
-                        🏢 Commercial Night Janitorial
+                        🏢 Night Janitorial
                     </button>
                     <button type="button" class="action-btn btn-secondary" id="btnAddCleaner" onclick="addCleanerRow()">
                         ➕ Add Cleaner
                     </button>
+                    <button type="button" class="action-btn btn-secondary" id="btnCopySmsRota" onclick="copySmsRoster()">
+                        📋 Copy SMS Roster
+                    </button>
+                    <button type="button" class="action-btn btn-secondary" id="btnExportCsv" onclick="exportRotaCsv()">
+                        📊 Export CSV
+                    </button>
                     <button type="button" class="action-btn btn-primary" id="btnPrintRota" onclick="window.print()">
-                        🖨️ Print / Save PDF
+                        🖨️ Print / PDF
                     </button>
                 </div>
             </div>
@@ -492,7 +492,7 @@ html, body {
                 </div>
                 <div class="config-field">
                     <label for="inputWeekDate">Week Starting Date (Monday)</label>
-                    <input type="date" id="inputWeekDate" class="config-input" value="2026-10-19" onchange="updatePrintHeader()">
+                    <input type="date" id="inputWeekDate" class="config-input" value="2026-12-07" onchange="updatePrintHeader()">
                 </div>
                 <div class="config-field">
                     <label for="inputHourlyRate">Default Regular Hourly Pay ($)</label>
@@ -526,6 +526,14 @@ html, body {
                         <!-- Populated by JavaScript -->
                     </tbody>
                 </table>
+            </div>
+
+            <div class="pw-contextual-cta no-print" style="margin: 14px 0 4px; padding: 12px 14px; background: #f8fafc; border: 1px solid #dbeafe; border-radius: 10px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+                <div>
+                    <div style="font-size: 12.5px; color: #1e293b; font-weight: 700;">Tired of manually texting weekly shift changes &amp; tracking overtime? <span style="font-size:10px; color:#94a3b8; font-weight:500;">Partner</span></div>
+                    <div style="font-size: 11.5px; color: #64748b;">Sync recurring routes, GPS timecards &amp; automated crew dispatch in one dashboard.</div>
+                </div>
+                <a href="https://bbux.me/o9xAj2b5" target="_blank" rel="sponsored noopener noreferrer" style="display:inline-block; background:#2563eb; color:#ffffff !important; padding:9px 14px; border-radius:8px; font-weight:700; font-size:12.5px; text-decoration:none !important; white-space:nowrap;">Try Housecall Pro Dispatch &rarr;</a>
             </div>
 
             <!-- Real-Time Metrics Banner -->
@@ -944,7 +952,13 @@ document.addEventListener('DOMContentLoaded', function() {
     };
 
     window.applyPreset = function(type) {
-        if (type === 'residential') {
+        if (type === 'solo') {
+            window.cleaners = [
+                { name: 'Solo Route A: Ana G.', wage: 20.50, shifts: ['MORN_8', 'MORN_8', 'MORN_8', 'MORN_8', 'MORN_8', 'OFF', 'OFF'] },
+                { name: 'Solo Route B: Jordan P.', wage: 19.50, shifts: ['OFF', 'MORN_8', 'MORN_8', 'MORN_8', 'MORN_8', 'DEEP_8', 'OFF'] },
+                { name: 'Solo Route C: Samira K.', wage: 19.50, shifts: ['MORN_8', 'MORN_8', 'OFF', 'MORN_8', 'MORN_8', 'DEEP_8', 'OFF'] }
+            ];
+        } else if (type === 'residential') {
             window.cleaners = [
                 { name: 'Crew Lead: Sarah M.', wage: 21.00, shifts: ['MORN_8', 'MORN_8', 'MORN_8', 'MORN_8', 'MORN_8', 'OFF', 'OFF'] },
                 { name: 'Technician: Carlos R.', wage: 18.00, shifts: ['MORN_8', 'MORN_8', 'MORN_8', 'MORN_8', 'MORN_8', 'OFF', 'OFF'] },
@@ -970,6 +984,46 @@ document.addEventListener('DOMContentLoaded', function() {
 
         if (comp && pComp) pComp.innerText = comp.value;
         if (dt && pDt) pDt.innerText = dt.value;
+    };
+
+    window.copySmsRoster = function() {
+        var comp = (document.getElementById('inputCompanyName') || {}).value || 'Cleaning Crew';
+        var wk = (document.getElementById('inputWeekDate') || {}).value || '';
+        var days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+        var lines = [comp + ' — Weekly Shift Rota (Week of ' + wk + ')'];
+        window.cleaners.forEach(function(c) {
+            var active = [];
+            var hrs = 0;
+            c.shifts.forEach(function(s, i) {
+                var h = SHIFT_HOURS[s] || 0;
+                hrs += h;
+                if (h > 0) active.push(days[i] + ':' + SHIFT_LABELS[s].split(' ')[0]);
+            });
+            lines.push('• ' + c.name + ' (' + hrs + 'h): ' + (active.length ? active.join(', ') : 'OFF'));
+        });
+        var btn = document.getElementById('btnCopySmsRota');
+        if (navigator.clipboard) {
+            navigator.clipboard.writeText(lines.join('\n')).then(function() {
+                if (btn) { btn.innerText = '✅ Copied SMS!'; setTimeout(function(){ btn.innerText = '📋 Copy SMS Roster'; }, 1800); }
+            });
+        }
+    };
+
+    window.exportRotaCsv = function() {
+        var days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+        var rows = [['Cleaner', 'Rate($/hr)'].concat(days, ['Total Hrs', 'OT Hrs', 'Est Pay($)'])];
+        window.cleaners.forEach(function(c) {
+            var hrs = 0;
+            var sLabels = c.shifts.map(function(s){ hrs += (SHIFT_HOURS[s] || 0); return SHIFT_LABELS[s] || s; });
+            var reg = Math.min(40, hrs), ot = Math.max(0, hrs - 40);
+            var pay = reg * c.wage + ot * c.wage * 1.5;
+            rows.push(['"' + c.name.replace(/"/g, '""') + '"', c.wage.toFixed(2)].concat(sLabels, [hrs.toFixed(1), ot.toFixed(1), pay.toFixed(2)]));
+        });
+        var blob = new Blob([rows.map(function(r){ return r.join(','); }).join('\n')], { type: 'text/csv;charset=utf-8;' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'cleaning-shift-schedule.csv';
+        a.click();
     };
 
     renderTable();
