@@ -173,12 +173,12 @@ const TOOLS_DATA = [
     },
     {
         id: 'inventory-tracker',
-        title: 'Cleaning Supply Inventory Tracker',
+        title: 'Janitorial Inventory Management & Supply Par-Level Tracker (2026)',
         icon: '📦',
-        desc: 'Monitor chemical usage, microfiber supplies, and equipment levels with automatic reorder triggers.',
+        desc: 'Track janitorial chemicals, OSHA SDS inventory, commercial laundry 3-par microfiber stock, and reorder points with CSV export & concentrate burn math.',
         category: 'ops',
-        tag: 'Management',
-        featured: false,
+        tag: 'Flagship',
+        featured: true,
         url: '/tools/inventory-tracker/'
     },
     {
