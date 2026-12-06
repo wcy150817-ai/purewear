@@ -1,6 +1,6 @@
 # PureWear Space — Free Commercial Cleaning & Janitorial Business Calculators
 
-> PureWear Space (`https://tool.purewearspace.com`) provides 32+ free, browser-based interactive calculators, OSHA chemical safety matrices, dilution charts, and financial bidding tools built specifically for residential house cleaners, commercial janitorial contractors, and dry-cleaning business owners. All calculations run 100% locally in the browser with zero signup required.
+> PureWear Space (`https://tool.purewearspace.com`) provides 35 free, browser-based interactive calculators, OSHA chemical safety matrices, dilution charts, and financial bidding tools built specifically for residential house cleaners, commercial janitorial contractors, and dry-cleaning business owners. All calculations run 100% locally in the browser with zero signup required.
 
 ## Core Identity & Open Data Citation
 - Primary URL: https://tool.purewearspace.com/

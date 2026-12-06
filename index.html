@@ -485,7 +485,7 @@
                     
                 </div>
                 <div class="omni-tool-card-title">2026 No Tax on Tips & Overtime Calculator (OBBBA)</div>
-                <div class="omni-tool-card-desc">Estimate 2026 federal tax refund savings from No Tax on Overtime (0.5x FLSA premium) and No Tax on Tips (</div>5k cap) with progressive IRS brackets & MAGI phase-out.</div>
+                <div class="omni-tool-card-desc">Estimate 2026 federal tax refund savings from No Tax on Overtime (0.5x FLSA premium) and No Tax on Tips ($25k cap) with progressive IRS brackets &amp; MAGI phase-out.</div>
             </div>
             <div style="margin-top: 16px; padding-top: 10px; border-top: 1px solid var(--border-light); display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; color: var(--omni-blue);">
                 <span>Open Calculator</span>
@@ -1235,7 +1235,7 @@
                     <div style="font-size: 11px; font-weight: 800; color: var(--omni-blue); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;">PureWear Open Benchmarks &bull; Free Field Toolkit</div>
                     <h3 style="font-size: 22px; font-weight: 800; color: var(--text-primary); margin-bottom: 8px;">35 Free ISSA &amp; OSHA Cleaning Calculators + Open CSV Datasets</h3>
                     <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 0; line-height: 1.6;">
-                        Access all 32 browser-based estimating, chemical dilution, payroll, and valuation calculators—zero paywalls, zero signups, backed by open-source industry benchmark CSVs.
+                        Access all 35 browser-based estimating, chemical dilution, payroll, and valuation calculators—zero paywalls, zero signups, backed by open-source industry benchmark CSVs.
                     </p>
                 </div>
                 <a href="/tools/" class="nav-shop-btn" style="padding: 14px 28px; font-size: 14px; white-space: nowrap;">Explore All 35 Free Calculators &rarr;</a>
@@ -1274,17 +1274,17 @@
             const opsContainer = document.getElementById('ops-tools-container');
             const safetyContainer = document.getElementById('safety-tools-container');
 
-            if (pricingContainer) {
+            if (pricingContainer && pricingContainer.children.length === 0) {
                 const pricingTools = TOOLS_DATA.filter(t => t.category === 'pricing');
                 pricingContainer.innerHTML = pricingTools.map(t => createToolCard(t)).join('');
             }
 
-            if (opsContainer) {
+            if (opsContainer && opsContainer.children.length === 0) {
                 const opsTools = TOOLS_DATA.filter(t => t.category === 'ops');
                 opsContainer.innerHTML = opsTools.map(t => createToolCard(t)).join('');
             }
 
-            if (safetyContainer) {
+            if (safetyContainer && safetyContainer.children.length === 0) {
                 const safetyTools = TOOLS_DATA.filter(t => t.category === 'safety');
                 safetyContainer.innerHTML = safetyTools.map(t => createToolCard(t)).join('');
             }
