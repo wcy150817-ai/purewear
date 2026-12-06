@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tool.purewearspace.com/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://tool.purewearspace.com/resources.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
   <url>
     <loc>https://tool.purewearspace.com/about.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
   </url>
@@ -56,13 +56,13 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/commercial-bidding-calculator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/dilution-calculator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/hocl-bleach-dilution-calculator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/mileage-reimbursement-calculator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -122,25 +122,25 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/on-call-rotation-generator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/performance-review/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/profit-margin-calculator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/schedule-generator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/tip-calculator/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://tool.purewearspace.com/tools/move-out-deep-cleaning-calculator/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
