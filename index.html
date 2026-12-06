@@ -1315,7 +1315,11 @@
             countBadge.innerText = filtered.length + ' match' + (filtered.length === 1 ? '' : 'es');
 
             if (filtered.length === 0) {
-                resultsContainer.innerHTML = '<div style="grid-column: 1 / -1; text-align: center; padding: 48px; background: #fff; border-radius: 8px; border: 1px solid var(--border-light); color: var(--text-muted);">No tools found matching "' + val + '". Try "stain", "quote", "dilution", or "schedule".</div>';
+                resultsContainer.innerHTML = '';
+                const emptyBox = document.createElement('div');
+                emptyBox.style.cssText = 'grid-column: 1 / -1; text-align: center; padding: 48px; background: #fff; border-radius: 8px; border: 1px solid var(--border-light); color: var(--text-muted);';
+                emptyBox.textContent = 'No tools found matching "' + val + '". Try "stain", "quote", "dilution", or "schedule".';
+                resultsContainer.appendChild(emptyBox);
             } else {
                 resultsContainer.innerHTML = filtered.map(t => createToolCard(t)).join('');
             }

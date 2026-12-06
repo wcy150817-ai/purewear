@@ -84,8 +84,14 @@ function renderAllTools(filter = 'all', searchKeyword = '') {
     container.innerHTML = html;
 }
 
-// 页面加载完成后自动执行
+// 页面加载完成后仅在容器为空时执行客户端兜底渲染，避免覆盖已静态预渲染的 SEO 卡片与徽章
 document.addEventListener('DOMContentLoaded', function() {
-    renderHomeTools();
-    renderAllTools();
+    const homeContainer = document.getElementById('home-tools-container');
+    if (homeContainer && homeContainer.children.length === 0) {
+        renderHomeTools();
+    }
+    const allContainer = document.getElementById('all-tools-container');
+    if (allContainer && allContainer.children.length === 0) {
+        renderAllTools();
+    }
 });
